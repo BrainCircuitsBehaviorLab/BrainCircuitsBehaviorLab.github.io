@@ -5,12 +5,12 @@ import extra from '../../data/people-extra.json';
 
 const groupOf = (role: string) => {
   const r = role.toLowerCase();
-  if (r.includes('principal') || r.includes('cajal') || r.includes('research scientist')) return 'Group leaders & scientists';
+  if (r.includes('principal') || r.includes('cajal') || r.includes('research scientist')) return 'Principal investigators';
   if (r.includes('postdoc')) return 'Postdocs';
   if (r.includes('phd') || r.includes('msc')) return 'Students';
   return 'Technical & management';
 };
-const order = ['Group leaders & scientists', 'Postdocs', 'Students', 'Technical & management'];
+const order = ['Principal investigators', 'Postdocs', 'Students', 'Technical & management'];
 const grouped = order.map((g) => ({ name: g, members: people.filter((p) => groupOf(p.role) === g) }));
 const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('');
 ---
@@ -20,7 +20,7 @@ const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((
     <div class="container">
       <p class="kicker"><span class="num">P</span> People</p>
       <h1>The people behind the lab</h1>
-      <p class="lead">Physicists, biologists, engineers, mathematicians, computer scientists and psychologists, working across three groups.</p>
+      <p class="lead">Physicists, biologists, engineers, mathematicians, computer scientists and psychologists, working across four groups.</p>
       <div class="filters" role="group" aria-label="Filter members">
         <button class="chip-btn" aria-pressed="true" data-filter="all">Everyone <span>{people.length}</span></button>
         {grouped.map((g) => (

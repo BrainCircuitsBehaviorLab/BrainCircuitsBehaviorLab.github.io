@@ -33,6 +33,13 @@ export const groups = [
     blurb: 'Perceptual decisions, expectations and evidence integration in rodents and humans.',
   },
   {
+    name: 'Molecular Circuits of Memory',
+    pi: 'Carles Sindreu',
+    piSlug: 'carles-sindreu',
+    url: '',
+    blurb: 'Molecular approaches to map the functional circuits behind decision making and working memory.',
+  },
+  {
     name: 'Learning Circuits',
     pi: 'Hernando M. Vergara',
     piSlug: 'hernando-martinez-vergara',

@@ -173,6 +173,8 @@ for uid in seen:
     bio, imgs = clean_html(i['body'])
     people.append({'slug': slugify(i['title']), 'name': i['title'].strip(), 'role': role, 'email': email,
                    'photo': local(i['assetUrl']), 'bio': bio, 'oldUrl': i['url']})
+for x in people:
+    if x['slug'] == 'carles-sindreu': x['role'] = 'Principal Investigator'  # Hernando, 2026-12-04
 json.dump(people, open(DATA / 'people.json', 'w'), ensure_ascii=False, indent=1)
 hidden = [i['title'] for i in pp if i['urlId'] not in seen]
 
