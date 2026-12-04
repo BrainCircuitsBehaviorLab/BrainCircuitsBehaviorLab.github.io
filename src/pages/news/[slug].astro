@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import news from '../../data/news.json';
+
+export function getStaticPaths() {
+  return news.map((n, i) => ({ params: { slug: n.slug }, props: { item: n, newer: news[i - 1], older: news[i + 1] } }));
+}
+const { item: n, newer, older } = Astro.props;
+const date = new Date(n.date + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base title={n.title} description={n.summary || n.title} image={n.image ?? undefined}>
+  <article class="post">
+    <div class="container narrow">
+      <a class="back mono" href="/news/">← All news</a>
+      <p class="meta mono"><time datetime={n.date}>{date}</time>{n.tags.map((t) => <span class="chip">{t}</span>)}</p>
+      <h1>{n.title}</h1>
+      {n.summary && <p class="lead">{n.summary}</p>}
+    </div>
+    <div class="container narrow">
+      <div class="prose body" set:html={n.body} />
+      <nav class="pn" aria-label="More news">
+        {older ? <a href={`/news/${older.slug}/`}><span class="mono">Older</span>{older.title}</a> : <span />}
+        {newer && <a class="r" href={`/news/${newer.slug}/`}><span class="mono">Newer</span>{newer.title}</a>}
+      </nav>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .post { padding: 130px 0 96px; }
+  .back { font-size: .8rem; text-decoration: none; color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 28px 0 16px; font-size: .8rem; color: var(--accent-ink); text-transform: uppercase; letter-spacing: .05em; }
+  h1 { font-size: clamp(2rem, 4.6vw, 3.2rem); }
+  .body { margin-top: 32px; }
+  .body :global(.gallery) { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin: 2em 0; }
+  .body :global(.gallery img) { margin: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; cursor: zoom-in; }
+  .pn { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .pn a { display: flex; flex-direction: column; text-decoration: none; color: var(--text); font-family: var(--font-display); font-weight: 600; }
+  .pn .mono { font-size: .72rem; color: var(--muted); font-weight: 400; text-transform: uppercase; letter-spacing: .08em; }
+  .pn .r { text-align: right; }
+  dialog { padding: 0; border: 0; background: transparent; max-width: 94vw; max-height: 92vh; }
+  dialog img { max-width: 94vw; max-height: 92vh; border-radius: 10px; }
+  dialog::backdrop { background: rgba(5, 6, 9, .88); }
+</style>
+
+<dialog id="lightbox" aria-label="Image viewer"><img alt="" /></dialog>
+<script>
+  const dlg = document.getElementById('lightbox') as HTMLDialogElement;
+  const big = dlg.querySelector('img')!;
+  document.querySelectorAll<HTMLImageElement>('.body .gallery img, .body figure img').forEach((im) => {
+    im.style.cursor = 'zoom-in';
+    im.addEventListener('click', (e) => { e.preventDefault(); big.src = im.src; dlg.showModal(); });
+  });
+  dlg.addEventListener('click', () => dlg.close());
+</script>

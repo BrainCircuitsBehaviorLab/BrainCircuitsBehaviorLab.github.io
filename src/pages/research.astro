@@ -1,0 +1,206 @@
+---
+import Base from '../layouts/Base.astro';
+
+const themes = [
+  {
+    id: 'decisions',
+    label: 'Theme A',
+    title: 'The neural mechanisms of perceptual decision making',
+    intro: [
+      'Perception is the process of giving a meaningful interpretation to incoming sensory information. Its study builds on decades of psychophysical experiments and sensory electrophysiology. Despite a detailed understanding of some of the circuits that connect sensory stimuli with sensation and action, many fundamental questions remain open in perceptual decision making.',
+    ],
+    questions: [
+      'What is the origin of the spiking variability observed in the responses of most sensory areas?',
+      'Is it related to the behavioral variability seen when subjects face ambiguous stimuli?',
+      'How is perception penetrated by recent previous experience?',
+      'How is a stream of time-varying sensory information integrated to give a stable percept?',
+      'How is perception impaired in different brain disorders?',
+    ],
+    projects: [
+      {
+        title: 'The neural circuitry of expectation during decision making tasks',
+        pi: 'PI: Jaime de la Rocha',
+        figure: {
+          src: '/media/figure-website-project-priors-8fb6fe.webp',
+          w: 1500, h: 731,
+          caption:
+            'a, One trial of the task: cued by the center port LED, rats poke in the center port to trigger a mixture of two sounds, each associated with reward in the Left (L) or Right (R) port. Correct responses are rewarded with water and incorrect responses are punished with a time-out. b, Proportion of repeated responses (n = 10 animals) after a correct response in the repeating block (blue) or the alternating block (red). Blocks are set by the probability of repeating the previous stimulus category, Prep = 0.8 (repeating) or 0.2 (alternating). Insets show an example trial streak in each block. c–d, Example tetrode recording from the dorso-medial striatum (DMS) with the waveforms of six single units (d) and their auto-correlograms (e). Inset: 2D projection of the spike clusters. f, Spike raster (top) and peri-stimulus time histograms (bottom) of an example choice-selective DMS neuron; Left choices in green, Right choices in purple.',
+        },
+        body: [
+          'In this project, funded by the European Research Council (ERC-2015-CoG – 683209_PRIORS), we aim to characterize the neural basis of expectation, an instrumental aspect of perception, and its impact on perceptual decisions. We investigate which brain areas process previous experiences to generate predictive biases, which algorithms are used in this computation, and how neuronal circuits could implement them.',
+          'We are interested in how much the representation of the sensory environment is modulated by expectation, and in particular whether stimulus-evoked responses in early sensory areas are affected by expectation signals or by the recent history of stimuli, choices and rewards. To this end we train rats in a two-alternative forced choice (2AFC) task in which the weight and direction of expectation priors, together with the ambiguity of an auditory stimulus, are systematically manipulated. We characterize the impact of these priors on behavior while recording spiking activity in the auditory cortex, prefrontal areas and the striatum. Pharmacological and optogenetic experiments tell us the role of each area in the different aspects of the task, and statistical models describe both the behavior and the activity of neural populations.',
+          'In collaboration with Alex Hyafil (CRM, Barcelona) and David Robbe (INMED, Marseille).',
+        ],
+      },
+      {
+        title: 'The dynamics of sensory evidence integration during perceptual decision making',
+        pi: 'PI: Jaime de la Rocha',
+        body: [
+          'During perceptual discrimination, sensory information must be transformed into decision evidence and integrated over time to yield a choice. What causes the trial-to-trial variability that is ubiquitous in these tasks? Does neural variability in sensory areas introduce noise into the decision process, or does behavioral variability mainly reflect the dynamics of latent variables yet to be characterized? How are prior expectations combined with stimulus evidence? How can we build a biophysically realistic model that integrates and categorizes evidence?',
+          'To answer these questions we run psychophysical experiments in humans and rodents and analyze them with latent-variable dynamical models (such as diffusion models) and biophysically inspired network models. Electrophysiological recordings during the task let us characterize the circuit mechanisms of integration. We compare categorization dynamics, such as those of attractor models, with standard models such as the drift diffusion model, extend these models with urgency signals and measure what modulates them. We also study how evidence integration interacts with the planning and execution of the motor response: is the interaction bidirectional, and are the two processes carried out by separate circuits?',
+          'In collaboration with Alex Roxin, Klaus Wimmer and Alex Hyafil (CRM, Barcelona) and Tobias Donner (University of Hamburg).',
+        ],
+      },
+      {
+        title: 'Perceptual alterations in schizophrenia and anti-NMDAR encephalitis',
+        pi: 'Led by Daniel Linares · PI: Albert Compte',
+        figure: {
+          src: '/media/fig1-f99f40.webp',
+          w: 840, h: 564,
+          caption:
+            'A, The perceptual task. B, Psychometric function fitted to one example participant. C, Motion sensitivity for small and large stimuli for all participants (scz: patients with schizophrenia; control: healthy controls). Dots show each participant; boxes show the mean and 95% confidence interval. D, Suppression index for all participants. E, Lapses for all participants.',
+        },
+        body: [
+          'There is growing interest in perceptual effects in schizophrenia that could serve as a biomarker of the disease. Building on our parallel study of patients with anti-NMDAR encephalitis and with schizophrenia, we test these patients perceptually to establish (1) how robust the effects reported in schizophrenia are, (2) which effects are shared with anti-NMDAR encephalitis, suggesting a common synaptic basis, and (3) robust methods to test patients in the clinic for future diagnostic or prognostic use.',
+          'In collaboration with Josep Dalmau (ICREA/IDIBAPS) and Gisela Sugranyes (IDIBAPS).',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'working-memory',
+    label: 'Theme B',
+    title: 'The neural circuitry of working memory: memory interference and disease-mediated deficits',
+    intro: [
+      'Working memory (WM) is the maintenance and processing of information in the brain over brief periods of time. The brain areas involved and the underlying circuit mechanisms are still not fully understood. In a set of interdependent projects we characterize the circuit dynamics behind interference between memories in WM, using human participants, clinical populations and rodent models.',
+    ],
+    questions: [
+      'How do previously stored items or distractors interfere with the current content of WM? Is this a bug or a feature?',
+      'Can WM accuracy only decay with delay (for example by diffusion), or are there other temporal dependencies, such as retrieval at unexpected times?',
+      'How decoupled is the maintenance of memories from future motor plans?',
+      'Which mechanisms and neural dynamics underlie these interferences?',
+    ],
+    projects: [
+      {
+        title: 'Working memory interference in the healthy primate brain',
+        pi: 'PI: Albert Compte',
+        body: [
+          'We study how distractors and previous memories interfere with the items currently held in working memory. We run psychophysics, fMRI, EEG and TMS experiments with healthy participants, and analyze monkey electrophysiological recordings from collaborating laboratories (Christos Constantinidis, Julio Martinez-Trujillo, Jacqueline Gottlieb, Bijan Pesaran).',
+        ],
+      },
+      {
+        title: 'Working memory interference in disease',
+        pi: 'PI: Albert Compte',
+        body: [
+          'We study working memory in anti-NMDAR encephalitis, a disease caused by the internalization of NMDA receptors, with psychotic symptoms in the acute phase and protracted cognitive deficits after hospital discharge. We test patients longitudinally during recovery and compare them with patients with schizophrenia, given their convergent symptoms and a possible shared NMDAR substrate.',
+          'We explore the mechanisms of WM interference differences with EEG, fMRI and MRS, and link them to NMDAR function with computational models that can be tested further in animals. We also study aspects of long-term memory and sleep, their dependence on NMDARs and their interaction with WM. More recently we have included patients with anti-LGI1 encephalitis, in which the synaptic protein LGI1 is depleted in limbic structures.',
+          'In collaboration with Josep Dalmau (ICREA/IDIBAPS) and Pablo Jercog (IDIBAPS).',
+        ],
+      },
+      {
+        title: 'Detailed neural circuitry: working memory interference in rodent models',
+        pi: 'PIs: Albert Compte and Jaime de la Rocha',
+        figure: {
+          src: '/media/figure-wm-headfixed-webpage-9ba278.webp',
+          w: 904, h: 524,
+          caption:
+            'a, The 2AFC delayed-response task in head-fixed mice: a lateral speaker cues the rewarded port; after a variable delay (0 to 10 s) two water spouts move forward and the animal responds by licking one of them. Correct responses are rewarded with water; errors are punished with a time-out. b, Top: proportion of correct responses as a function of delay (individual mice left, average right; n = 40). Errors split into memory errors (forgetting during the delay) and non-memory errors or lapses, which appear even at zero delay. Bottom: the probability of repeating the previous response does not interact with delay, so repetitions are not memory errors. c, Example recording with a 64-channel silicon probe (six channels shown) in the anterior lateral motor cortex (ALM). d, Spike raster and PSTHs of an example neuron in correct Right (orange) and Left (blue) trials with a 10 s delay. e, The hidden Markov model used to explain behavior: a WM module with double-well attractor dynamics and a reinforcement-learning module that reinforces previous actions.',
+        },
+        body: [
+          'We designed a 2AFC auditory delayed-response task and a parametric visuospatial WM task in mice. Animals perform the tasks in high-throughput, computer-controlled set-ups that produce very large data sets. We combine recordings during the task, using wide-field calcium imaging or electrophysiology, with a fine statistical characterization of behavior and its relation to neural activity.',
+          'We also study how WM is altered in a mouse model of anti-NMDAR encephalopathy, to understand the role of NMDARs in WM and to characterize the executive deficits seen in patients during recovery (with Josep Dalmau and Pablo Jercog, IDIBAPS). Finally, we study interference between simultaneous tasks by modeling and analyzing electrophysiology from a dual-task experiment in mice (with Chengyu Li, ION Shanghai).',
+        ],
+      },
+    ],
+  },
+];
+---
+<Base title="Research" description="Research at the Brain Circuits and Behavior Lab: perceptual decision making and working memory, in humans, rodents and models, and their alterations in anti-NMDAR encephalitis and schizophrenia.">
+  <header class="page-hero">
+    <div class="grid-bg"></div>
+    <div class="container">
+      <p class="kicker"><span class="num">R</span> Research</p>
+      <h1>From sensory evidence to held memories</h1>
+      <p class="lead">Two lines of work, six projects. Each combines behavior in humans and animals, neural recordings and computational models.</p>
+      <nav class="toc" aria-label="Research themes">
+        {themes.map((t) => (
+          <a href={`#${t.id}`}><span class="mono">{t.label}</span>{t.title.split(':')[0]}</a>
+        ))}
+      </nav>
+    </div>
+  </header>
+
+  {themes.map((t, ti) => (
+    <section id={t.id} class:list={[{ band: ti % 2 === 1 }]}>
+      <div class="container">
+        <div class="theme-head">
+          <div>
+            <p class="kicker"><span class="num">{t.label}</span></p>
+            <h2>{t.title}</h2>
+            {t.intro.map((p) => <p class="lead">{p}</p>)}
+          </div>
+          <aside class="questions card">
+            <p class="mono q-label">Open questions</p>
+            <ol>
+              {t.questions.map((q) => <li>{q}</li>)}
+            </ol>
+          </aside>
+        </div>
+
+        <div class="projects">
+          {t.projects.map((p, i) => (
+            <article class="project reveal">
+              <div class="p-side">
+                <span class="p-num mono">{String(ti * 3 + i + 1).padStart(2, '0')}</span>
+              </div>
+              <div class="p-main">
+                <h3>{p.title}</h3>
+                <p class="mono pi">{p.pi}</p>
+                <div class:list={['p-grid', { 'has-fig': !!p.figure }]}>
+                  <div class="prose">
+                    {p.body.map((b) => <p>{b}</p>)}
+                  </div>
+                  {p.figure && (
+                    <figure class="fig">
+                      <a href={p.figure.src}><img src={p.figure.src} alt="" width={p.figure.w} height={p.figure.h} loading="lazy" /></a>
+                      <details>
+                        <summary class="mono">Figure legend</summary>
+                        <p>{p.figure.caption}</p>
+                      </details>
+                    </figure>
+                  )}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  ))}
+</Base>
+
+<style>
+  .toc { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .toc a { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; border: 1px solid var(--line-strong); border-radius: 14px; text-decoration: none; color: var(--text); font-family: var(--font-display); font-weight: 600; max-width: 380px; background: color-mix(in srgb, var(--surface) 70%, transparent); }
+  .toc a:hover { border-color: var(--accent); color: var(--text); }
+  .toc .mono { font-size: .72rem; color: var(--accent-ink); font-weight: 400; text-transform: uppercase; letter-spacing: .08em; }
+
+  .theme-head { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: start; margin-bottom: 56px; }
+  .theme-head h2 { max-width: 22ch; }
+  .questions { padding: 24px 26px; position: sticky; top: 96px; }
+  .q-label { font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-ink); margin-bottom: .8em; }
+  .questions ol { margin: 0; padding-left: 1.2em; }
+  .questions li { margin-bottom: .55em; font-size: .97rem; }
+  .questions li::marker { color: var(--accent); font-family: var(--font-mono); }
+
+  .projects { display: flex; flex-direction: column; }
+  .project { display: grid; grid-template-columns: 80px 1fr; gap: 24px; padding: 40px 0; border-top: 1px solid var(--line); }
+  .p-num { font-size: 2.2rem; color: var(--accent); line-height: 1; }
+  .project h3 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); max-width: 30ch; }
+  .pi { font-size: .82rem; color: var(--muted); margin-bottom: 1.2em; }
+  .p-grid { display: grid; gap: 32px; }
+  .p-grid.has-fig { grid-template-columns: 1.05fr 1fr; align-items: start; }
+  .prose p { color: color-mix(in srgb, var(--text) 88%, var(--muted)); }
+  .p-grid > * { min-width: 0; }
+  .fig { margin: 0; }
+  .fig img { width: 100%; height: auto; border-radius: var(--radius-sm); background: #fff; padding: 10px; border: 1px solid var(--line); }
+  details { margin-top: 10px; font-size: .88rem; color: var(--muted); }
+  summary { cursor: pointer; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent-ink); }
+  details p { margin-top: .6em; line-height: 1.55; }
+
+  @media (max-width: 900px) {
+    .theme-head, .p-grid.has-fig { grid-template-columns: 1fr; }
+    .questions { position: static; }
+    .project { grid-template-columns: 1fr; gap: 8px; }
+  }
+</style>

@@ -1,0 +1,93 @@
+[
+ {
+  "slug": "tffany-oa-jodar",
+  "name": "Tíffany Oña-Jodar",
+  "affiliation": "Allen Institute, Seattle",
+  "photo": "/media/tiffany-ona-5u2a0404-wb-web-square-eee623.webp",
+  "bio": "<p>Tiffany Oña Jodar is originally from Barcelona, Spain, where she studied Biomedical Sciences at the Autonomous University of Barcelona. To pursue her master’s degree, she moved to Regensburg, Germany, where she worked under the supervision of Veronica Egger. She characterized the dynamics of granule cells in the olfactory bulb using sodium imaging combined with patch-clamp electrophysiology in brain slices. For her doctorate studies, she was awarded a La Caixa Fellowship and conducted her research at the Brain Circuits and Behavior Lab, supervised by Jaime de la Rocha and Albert Compte in Barcelona. During these studies, she developed a behavioral paradigm in mice to characterize short-term memory errors and their corresponding neural profiles. By combining carefully quantified behavior with electrophysiological recordings and modeling, she gained insights into the various behavioral strategies that animals use to solve the task and their distinct dynamics during errors. In her postdoctoral work at the Allen Institute, she aims to explore flexible foraging behavior during an odor navigation task and describe which neural circuits allow mice to optimally harvest their environment.</p>"
+ },
+ {
+  "slug": "gasso",
+  "name": "Patricia Gassó",
+  "affiliation": "University of Barcelona/IDIBAPS",
+  "photo": "/media/patricia-gasso-88936c.webp",
+  "bio": "<p>Dr. Gassó, who graduated in Health Biology, is a Professor of Pharmacology in the Department of Basic Clinical Practice at the Faculty of Medicine and Health Sciences of the University of Barcelona. She is an accredited R3A researcher at IDIBAPS in the Schizophrenia Group, a member of the G04 group of CIBERSAM, and part of the consolidated research group Clinical Pharmacology and Pharmacogenetics (SGR00672). Her research focuses on the molecular basis of the pathophysiology of schizophrenia and other mental disorders, as well as the pharmacogenetics and pharmacogenomics of psychotropic drugs. She has published around 100 peer-reviewed articles and has participated in more than 40 competitive research projects. In the last years, together with psychiatrist Dr. Eduard Parellada, director of the Schizophrenia Unit at Hospital Clinic of Barcelona, Dr. Gassó has been leading a research line mainly supported by the Spanish Ministry of Science (PI24/00929; PI21/00552; PI18/1005). This line of research involves convergent and translational studies using cellular, animal, and human models to investigate the pathophysiological mechanisms and potential new therapeutic targets of schizophrenia, with a particular focus on glutamatergic dysregulation and apoptotic processes..</p>"
+ },
+ {
+  "slug": "hu",
+  "name": "Ji Hu",
+  "affiliation": "ShanghaiTech University, Shanghai",
+  "photo": "/media/ji-hu-2981ed.webp",
+  "bio": ""
+ },
+ {
+  "slug": "horga",
+  "name": "Guillermo Horga",
+  "affiliation": "Columbia University, New York",
+  "photo": "/media/guillermo-hirga-d059f1.webp",
+  "bio": "<p>I am a tenured Associate Professor of Psychiatry at Columbia University and the New York State Psychiatric Institute (NYSPI). I also co-direct a new center at NYSPI, the Center for Clinical, Cognitive, and Computational Neuroscience (C3N), focused on applied cognitive and computational approaches to psychiatry, and am an affiliate member of the Columbia Center for Theoretical Neuroscience. I am clinically trained as a psychiatrist and completed a PhD in clinical and experimental neuroscience at the University of Barcelona and a postdoctoral research fellowship with Brad Peterson at Columbia University, where I acquired expertise in advanced neuroimaging methods and cognitive and developmental neuroscience applied to the mechanistic study of cognition in health and mental illness. Work in my lab is focused on human cognitive and computational neuroscience and multimodal neuroimaging of psychosis, with a long-standing focus on auditory verbal hallucinations. This research, funded by NIMH and foundation grants, currently focuses on two major themes. The first is on quantifying the dopamine-related and inferential processes underlying psychosis in schizophrenia, using a theory-driven computational framework focused on perceptual inference to explain hallucinations and delusions. A second line of work focuses on the development and validation of behavioral, computational, and neuroimaging markers for schizophrenia. In particular, my lab has pioneered validations, optimization (e.g., to enhance reliability), harmonization methods, and applications of neuromelanin-sensitive MRI to psychotic disorders as well as to multi-site samples. For these lines of work, we have also developed several fMRI, cognitive, and analytical methods (including several novel tasks and related computational- model-based analyses) to study perceptual inference and its alterations in psychotic disorders.</p>"
+ },
+ {
+  "slug": "khadimallah",
+  "name": "Ines Khadimallah",
+  "affiliation": "Lausanne University Hospital",
+  "photo": "/media/ines-khadimallah-226633.webp",
+  "bio": "<p>Dr. Ines Khadimallah, PhD, is a group leader of the Cognitive Disorders Research Lab. at the Center for Psychiatric Neuroscience, Lausanne University Hospital (CHUV), Switzerland. Her research focuses on cognitive deficits in psychiatric disorders, with a particular interest in NMDAR hypofunction, redox dysregulation, and mitochondrial and microRNA-related mechanisms in early and treatment-resistant psychosis. She has contributed to the identification of mechanism-based peripheral biomarkers, including exosomal miR-137/COX6A2 and redox markers, to support stratification and early intervention strategies in psychosis and clinical high-risk populations.</p>"
+ },
+ {
+  "slug": "schmack",
+  "name": "Katharina Schmack",
+  "affiliation": "Crick Institute, London",
+  "photo": "/media/katharina-schmack-66a8f2.webp",
+  "bio": "<p>Katharina Schmack received her medical and doctoral degrees from Charité, Berlin in 2009. She then completed her postdoctoral training, clinical scientist fellowship and psychiatry specialization at Charité, Berlin. In 2018, she was awarded a research fellowship from the German National Academy of Sciences, Leopoldina, and joined Cold Spring Harbor Laboratory, New York, as a research investigator. In 2021, she opened her own lab at the Francis Crick Institute, London. Her appointment is shared with University College London and the North London NHS Foundation Trust, where she is part of a multidisciplinary team providing care for people with severe mental illness. Her research focuses on psychosis. Her group investigates the neural circuits and immune processes giving rise to hallucinations and other psychotic symptoms. Using a cross-species approach, they study both patients and mice with behavioural tests, computational models, and in-vivo measures and manipulations.</p>"
+ },
+ {
+  "slug": "wang",
+  "name": "Min Wang",
+  "affiliation": "Yale School of Medicine",
+  "photo": "/media/min-wang-146c5f.webp",
+  "bio": ""
+ },
+ {
+  "slug": "murray",
+  "name": "John Murray",
+  "affiliation": "Dartmouth College",
+  "photo": "/media/murray-photo-40255a.webp",
+  "bio": ""
+ },
+ {
+  "slug": "maudes",
+  "name": "Estibaliz Maudes",
+  "affiliation": "University Medical Center Göttingen",
+  "photo": "/media/esti-maudes-258184.webp",
+  "bio": ""
+ },
+ {
+  "slug": "modinos",
+  "name": "Gemma Modinos",
+  "affiliation": "Kings College London",
+  "photo": "/media/gemma-modinos-db905f.webp",
+  "bio": "<p>Gemma Modinos is Professor of Neuroscience &amp; Mental Health in the Department of Psychological Medicine at the Institute of Psychiatry, Psychology &amp; Neuroscience, King's College London. She is also a Group Leader at the MRC Centre for Neurodevelopmental Disorders at King's. The research in Modinos Lab investigates the brain mechanisms involved in vulnerability for psychosis, with a particular focus on GABA and glutamate neurotransmission, and whether targeting these mechanisms may unlock the identification of new therapeutic strategies. Our expertise is strongly based in the use of multi-modal, multi-scale neuroimaging methods across the psychosis spectrum, including translational imaging studies in relevant animal models, experimental medicine studies in humans, and bioinformatic pipelines. In 2018, Gemma founded and is since co-chair of ENIGMA Schizotypy, the world’s largest collaborative consortium for neuroimaging research in schizotypy. Our research includes funding from the Wellcome Trust, The Royal Society, Academy of Medical Sciences, MRC, NIHR Maudsley BRC, and NIMH, and has been recognised by international awards such as the 2023 SIRS Research Excellence Award to Gemma and multiple early-career awards to the junior researchers in the lab. Gemma is former Chair of the Young Academy of Europe, current member of the Executive Board of the Schizophrenia International Research Society, member of Academia Europaea, Deputy Editor for Schizophrenia Research and EDI Lead for the NIHR Maudsley BRC Psychosis and Mood Disorders Theme.</p>"
+ },
+ {
+  "slug": "geis",
+  "name": "Christian Geis",
+  "affiliation": "University Hospital Jena",
+  "photo": "/media/geis-dbab99.webp",
+  "bio": "<p>Department of Neurology, University Hospital Jena. Bioskectch : Christian Geis studied medicine in Würzburg, Basel and London. After his internship in Neurology, he was appointed as Professor for Neurology and Neuroscience at the Department of Neurology at Jena University Hospital in 2012. He continued parallel clinical work and neuroscience research on immune mechanisms in the central nervous system. In 2019 he received an endowed Chair for Neurology and Neuroscience from the Hermann and Lilly Schilling foundation. In 2023 he was appointed as Chair and Director of the Department of Neurology at Jena University Hospital. His research focus is translational neuroimmunology with methodical focus on animal models, therapeutic developments, electrophysiology, and super-resolution imaging. He is heading projects on encephalopathy after systemic inflammation and coordinates national projects on antibody-mediated disorders of the central nervous system.</p>"
+ },
+ {
+  "slug": "josep-dalmau-md-phd",
+  "name": "Josep Dalmau",
+  "affiliation": "IDIBAPS/Caixa Research Institute",
+  "photo": "/media/dalmau-pic-b7e498.webp",
+  "bio": ""
+ },
+ {
+  "slug": "albert-compte-phd",
+  "name": "Albert Compte",
+  "affiliation": "Brain Circuits and Behavior Lab, IDIBAPS.",
+  "photo": "/media/compte-corbata-714d2b.webp",
+  "bio": "<p>Brain Circuits and Behavior Lab, IDIBAPS. </p>"
+ }
+]

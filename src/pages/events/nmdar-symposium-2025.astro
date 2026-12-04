@@ -1,0 +1,192 @@
+---
+import Base from '../../layouts/Base.astro';
+import speakers from '../../data/symposium-speakers.json';
+
+const L = (name: string, url?: string) => ({ name, url });
+const program = [
+  {
+    day: 'Day 1 · Tuesday 9 December 2025',
+    blocks: [
+      { time: '9:00 – 9:20', title: 'Registration' },
+      { time: '9:20 – 9:40', title: 'Welcome', who: 'Josefina Castro (Hospital Clínic/IDIBAPS), Jordi Alberch (Univ. Barcelona/IDIBAPS), Susana Puig (Hospital Clínic/IDIBAPS)' },
+      { session: 'Session 1 · Molecular mechanisms of neuropsychiatric disorders', chair: 'Chair: Gisela Sugranyes (IDIBAPS/CIBERSAM)' },
+      { time: '9:40 – 10:20', speaker: L('Josep Dalmau'), aff: 'IDIBAPS/CIBERER/Caixa Research Institute, Barcelona', title: 'Anti-NMDA Receptor Encephalitis: From One Patient to a New Disease, and the Birth of a Field' },
+      { time: '10:20 – 11:00', speaker: L('Ines Khadimallah'), aff: 'Lausanne University Hospital', title: 'NMDAR Co-Agonist Pathways in Treatment-Resistant First-Episode Psychosis' },
+      { time: '11:00 – 11:30', title: 'Coffee break', brk: true },
+      { time: '11:30 – 12:10', speaker: L('Gemma Modinos', 'https://www.kcl.ac.uk/people/gemma-modinos'), aff: 'King’s College London', title: 'Role of excitation/inhibition imbalance in high-risk and early psychosis' },
+      { time: '12:10 – 12:50', speaker: L('Guillermo Horga', 'https://www.neurosciencephd.columbia.edu/content/guillermo-horga-md-phd'), aff: 'Columbia University, New York', title: 'Neuromelanin-sensitive MRI as a marker of dopaminergic dysfunction in psychotic disorders' },
+      { time: '13:00 – 14:30', title: 'Lunch with posters (CEK)', brk: true },
+      { session: 'Session 2 · Preclinical research of NMDA-related neuropathologies: comparing animal models across the NMDA-disease spectrum', chair: 'Chair: Eduard Parellada (H. Clínic/Univ. de Barcelona/IDIBAPS/CIBERSAM)' },
+      { time: '14:30 – 15:10', speaker: L('Estíbaliz Maudes', 'https://neuropathologie.umg.eu/forschung/arbeitsgruppen-labore/ag-martin-weber/'), aff: 'University Medical Center Göttingen', title: 'Modelling anti-NMDAR encephalitis, from passive transfer to active immunization models' },
+      { time: '15:10 – 15:50', speaker: L('Christian Geis', 'https://www.uniklinikum-jena.de/neuro/Sektion+Translationale+Neuroimmunologie.html'), aff: 'Jena University Hospital', title: 'NMDA receptor encephalitis: from molecules to network' },
+      { time: '15:50 – 16:30', speaker: L('Ji Hu'), aff: 'ShanghaiTech University, Shanghai', title: 'Anti-NMDAR Autoantibodies: Circuit Mechanisms of Pathology and Therapeutic Applications' },
+      { time: '16:30 – 17:00', title: 'Coffee break', brk: true },
+      { time: '17:00 – 17:40', speaker: L('Katharina Schmack', 'https://www.crick.ac.uk/research/labs/katharina-schmack'), aff: 'Crick Institute, London', title: 'Hallucinating mice, ketamine and anti-NMDAR autoimmunity – towards mechanistic treatments for psychosis' },
+      { time: '17:40 – 18:20', speaker: L('Patricia Gassó', 'https://www.clinicbarcelona.org/profesionales/patricia-gasso'), aff: 'Univ. of Barcelona/IDIBAPS/CIBERSAM', title: 'A postnatal ketamine mouse model to investigate the pathophysiological mechanisms and new therapeutic targets of schizophrenia' },
+      { time: '18:20 – 19:30', title: 'Posters with wine and cheese (CEK)', brk: true },
+    ],
+  },
+  {
+    day: 'Day 2 · Wednesday 10 December 2025',
+    blocks: [
+      { session: 'Session 3 · The role of NMDAR in working memory: a comparison across models and diseases', chair: 'Chair: Carles Sindreu (CIBERER/IDIBAPS, Barcelona)' },
+      { time: '9:30 – 10:10', speaker: L('Min Wang', 'https://medicine.yale.edu/profile/min-wang/'), aff: 'Yale School of Medicine, New Haven', title: 'NMDAR are critical for dorsolateral prefrontal cortical neurons mediating working memory in macaque' },
+      { time: '10:10 – 10:50', speaker: L('Tíffany Oña-Jodar', 'https://alleninstitute.org/person/tiffany-ona-jodar/'), aff: 'Allen Institute, Seattle', title: 'NMDA Receptor blockade increases repeating lapses but not working memory stability' },
+      { time: '10:50 – 11:20', title: 'Coffee break (posters)', brk: true },
+      { time: '11:20 – 12:00', speaker: L('Albert Compte', '/people/albert-compte/'), aff: 'IDIBAPS, Barcelona', title: 'Mechanisms of reduced serial dependence in working memory in patients with anti-NMDAR encephalitis and schizophrenia' },
+      { time: '12:00 – 12:40', speaker: L('John Murray', 'https://murraylab.org/'), aff: 'Dartmouth College, Hanover', title: 'Modeling the effects of ketamine on working memory in humans' },
+      { time: '12:40 – 13:30', title: 'Final discussion', who: 'Moderator: Jaime de la Rocha (IDIBAPS, Barcelona)' },
+    ],
+  },
+];
+---
+<Base title="NMDAR Hypofunction symposium (2025)" description="NMDAR Hypofunction at the Crossroads of Psychosis and Cognition: Insights from Schizophrenia and Anti-NMDAR Encephalitis. Campus Clínic symposium, 9–10 December 2025, IDIBAPS Barcelona.">
+  <header class="page-hero ev">
+    <div class="grid-bg"></div>
+    <div class="container ev-head">
+      <div>
+        <p class="kicker"><span class="num">E</span> Campus Clínic Symposium · 9–10 Dec 2025</p>
+        <h1 class="ev-title">NMDAR Hypofunction at the Crossroads of Psychosis and Cognition</h1>
+        <p class="lead">Insights from Schizophrenia and Anti-NMDAR Encephalitis. Centre Esther Koplowitz, IDIBAPS, Barcelona.</p>
+        <p class="past mono">This event has taken place. Registration is closed.</p>
+      </div>
+      <img class="poster" src="/media/portada-congres-nmdar-hypofunction-2025--8aba53.webp" alt="Symposium poster" width="1400" height="1091" />
+    </div>
+  </header>
+
+  <section class="tight">
+    <div class="container two">
+      <div>
+        <h2 class="h"><span class="mono">01</span> Abstract</h2>
+        <div class="prose">
+          <p>Schizophrenia is a complex psychiatric disorder with elusive biological underpinnings. Among competing theories, the glutamatergic hypothesis, which posits a hypofunction of N-methyl-D-aspartate receptors (NMDARs), has gained substantial empirical support. In parallel, anti-NMDAR encephalitis, an autoimmune disease in which antibodies target and disrupt NMDARs, offers a distinct yet mechanistically convergent perspective on NMDAR dysfunction in the human brain.</p>
+          <p>This workshop brings together experts from molecular psychiatry, immunology, and cognitive neuroscience to explore the role of NMDARs in both pathophysiology and cognition, through the lens of these two conditions. The first part of the workshop focuses on the molecular and cellular mechanisms that implicate NMDAR hypofunction in schizophrenia, including evidence from genetic, pharmacological, and post-mortem studies. The discussion then pivots to anti-NMDAR encephalitis, highlighting its clinical features, immunological basis, and the insights it offers into receptor-level disruptions.</p>
+          <p>Despite vastly different etiologies, both disorders manifest overlapping symptoms, such as psychosis and severe cognitive impairments, raising compelling questions about shared circuit-level vulnerabilities. Building on this comparison, the final segment examines the role of NMDARs in working memory, a basic cognitive function similarly disrupted in both conditions. By using these two clinical syndromes as naturalistic “models” of NMDAR disruption, we aim to shed light on whether NMDARs are not only necessary but also fundamentally involved in sustaining working memory processes. This session integrates findings from human experiments, computational modeling, and animal studies to propose a mechanistic framework linking receptor-level dysfunction to cognitive deficits.</p>
+          <p>By weaving together insights from psychiatry, neurology, and systems neuroscience, this workshop aims to advance our understanding of NMDAR function in health and disease, and to stimulate interdisciplinary discussion on how converging biological mechanisms can inform future diagnostic and therapeutic strategies.</p>
+        </div>
+      </div>
+      <aside class="card side">
+        <p class="mono lbl">Organizers</p>
+        <ul>
+          <li>Maria Rodés, IDIBAPS</li>
+          <li><a href="https://www.clinicbarcelona.org/profesionales/gisela-sugranyes">Gisela Sugranyes</a>, IDIBAPS, Hospital Clínic, CIBERSAM</li>
+          <li><a href="/people/jaime-de-la-rocha/">Jaime de la Rocha</a>, IDIBAPS</li>
+          <li><a href="/people/albert-compte/">Albert Compte</a>, IDIBAPS</li>
+          <li><a href="https://www.clinicbarcelona.org/profesionales/josep-dalmau">Josep Dalmau</a>, IDIBAPS, Caixa Research Institute, CIBERER</li>
+        </ul>
+        <p class="small muted">On behalf of the intramural IDIBAPS Multidisciplinary program Synaptic Autoimmunity in Neurology, Psychiatry and Cognitive Neuroscience.</p>
+        <p class="mono lbl">Venue</p>
+        <p class="small">Auditori Esteve (planta altell)<br />Centre Esther Koplowitz<br />c. Rosselló 149-153, 08036 Barcelona</p>
+        <p class="mono lbl">Contact</p>
+        <p class="small"><a href="mailto:neuroinmunologialab@gmail.com">neuroinmunologialab@gmail.com</a></p>
+        <div class="hosts">
+          <img src="/media/logo-idibaps-centered-f6aa77.webp" alt="IDIBAPS" loading="lazy" />
+          <img src="/media/institut-de-neurociencies-logo-f9c85a.webp" alt="Institut de Neurociències, Universitat de Barcelona" loading="lazy" />
+          <img src="/media/h-cli-cc-81nic-logo-21476c.webp" alt="Hospital Clínic" loading="lazy" />
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="tight band">
+    <div class="container">
+      <h2 class="h"><span class="mono">02</span> Speakers</h2>
+      <ul class="spk">
+        {speakers.map((s) => (
+          <li id={s.slug}>
+            <details class="card">
+              <summary>
+                <div class="sp-ph">{s.photo ? <img src={s.photo} alt="" loading="lazy" /> : <span>{s.name.split(' ').map((w) => w[0]).slice(0, 2).join('')}</span>}</div>
+                <div>
+                  <h3>{s.name}</h3>
+                  <p class="muted small">{s.affiliation.replace(/\.$/, '')}</p>
+                  {s.bio.length > 80 && <span class="mono more">Biography +</span>}
+                </div>
+              </summary>
+              {s.bio.length > 80 && <div class="bio prose" set:html={s.bio} />}
+            </details>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="container">
+      <h2 class="h"><span class="mono">03</span> Program</h2>
+      <div class="days">
+        {program.map((d) => (
+          <div class="day">
+            <h3 class="day-t mono">{d.day}</h3>
+            <ol class="prog">
+              {d.blocks.map((b: any) => b.session ? (
+                <li class="sess"><strong>{b.session}</strong><span class="muted small">{b.chair}</span></li>
+              ) : (
+                <li class:list={[{ brk: b.brk }]}>
+                  <span class="t mono">{b.time}</span>
+                  <div>
+                    {b.speaker && <p class="who">{b.speaker.url ? <a href={b.speaker.url}>{b.speaker.name}</a> : b.speaker.name} <span class="muted">· {b.aff}</span></p>}
+                    <p class="what">{b.title}</p>
+                    {b.who && <p class="muted small">{b.who}</p>}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
+      </div>
+      <div class="support">
+        <p class="mono lbl">With the support of</p>
+        <div class="logos">
+          <img src="/media/isciii1-e7eced.webp" alt="Instituto de Salud Carlos III" loading="lazy" />
+          <img src="/media/logotipo-de-la-agencia-estatal-de-invest-533ccc.webp" alt="Agencia Estatal de Investigación" loading="lazy" />
+          <img src="/media/logo-funfacion-caixa-e57ba7.webp" alt="Fundación la Caixa" loading="lazy" />
+          <img src="/media/fundacio-privada-cellex-f10a16.webp" alt="Fundació Privada Cellex" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .ev-head { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
+  .ev-title { font-size: clamp(2rem, 4.4vw, 3.4rem); max-width: 20ch; }
+  .poster { border-radius: var(--radius); border: 1px solid var(--line); box-shadow: var(--shadow); }
+  .past { display: inline-block; font-size: .78rem; padding: 6px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); }
+  .h { font-size: clamp(1.4rem, 2.6vw, 1.9rem); display: flex; gap: 14px; align-items: baseline; margin-bottom: 28px; }
+  .h .mono { font-size: .85rem; color: var(--accent); font-weight: 400; }
+  .two { display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: start; }
+  .side { padding: 24px; position: sticky; top: 96px; }
+  .side ul { margin: 0 0 1em; padding-left: 1.1em; font-size: .93rem; }
+  .lbl { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-ink); margin: 1.2em 0 .4em; }
+  .lbl:first-child { margin-top: 0; }
+  .small { font-size: .9rem; }
+  .hosts { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; background: #fff; padding: 12px; border-radius: 12px; align-items: center; justify-content: space-around; }
+  .hosts img { height: 34px; width: auto; }
+  .spk { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; align-items: start; }
+  .spk li { scroll-margin-top: 100px; }
+  .spk summary { list-style: none; display: flex; gap: 14px; align-items: center; padding: 14px; cursor: pointer; }
+  .spk summary::-webkit-details-marker { display: none; }
+  .sp-ph { width: 72px; height: 72px; border-radius: 50%; overflow: hidden; flex: none; background: var(--surface-2); display: grid; place-items: center; font-family: var(--font-display); color: var(--faint); }
+  .sp-ph img { width: 100%; height: 100%; object-fit: cover; }
+  .spk h3 { font-size: 1.05rem; margin: 0 0 2px; }
+  .spk p { margin: 0; }
+  .more { font-size: .72rem; color: var(--accent-ink); text-transform: uppercase; }
+  .bio { padding: 0 18px 8px; font-size: .92rem; }
+  .days { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .day-t { font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent-ink); }
+  .prog { list-style: none; margin: 0; padding: 0; }
+  .prog li { display: grid; grid-template-columns: 110px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .93rem; }
+  .prog li.sess { display: flex; flex-direction: column; gap: 2px; padding: 18px 0 10px; border-bottom: 1px solid var(--line-strong); }
+  .prog li.sess strong { font-family: var(--font-display); font-size: 1.02rem; }
+  .prog li.brk { color: var(--muted); }
+  .prog p { margin: 0; }
+  .t { font-size: .78rem; color: var(--muted); padding-top: 2px; }
+  .who { font-weight: 600; }
+  .who a { text-decoration: none; }
+  .what { color: color-mix(in srgb, var(--text) 85%, var(--muted)); }
+  .support { margin-top: 48px; }
+  .logos { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; background: #fff; border-radius: 14px; padding: 16px 24px; }
+  .logos img { height: 56px; width: auto; }
+  @media (max-width: 900px) { .ev-head, .two, .days { grid-template-columns: 1fr; } .side { position: static; } .prog li { grid-template-columns: 1fr; gap: 2px; } }
+</style>

@@ -1,0 +1,38 @@
+[
+ {
+  "src": "/media/raw-data5-2e5d7c.webp",
+  "alt": "Raw neural traces from the sixteen channels recorded in striatum"
+ },
+ {
+  "src": "/media/rats-border-sepia-overexposed-bf889c.webp",
+  "alt": "Video analysis of rat decisions"
+ },
+ {
+  "src": "/media/sketching-idibaps-by-sagar-cropped-ee0111.webp",
+  "alt": "Centre Esther Koplowitz (by Sagar)"
+ },
+ {
+  "src": "/media/lab-meeting-sept2018-7d069f.webp",
+  "alt": "Lab meeting"
+ },
+ {
+  "src": "/media/up-down-states-fig7-for-website-bf7e07.webp",
+  "alt": "UP/DOWN states from a spiking network model"
+ },
+ {
+  "src": "/media/raster-191-neurons-act-vs-inact-20s-each-6b39c3.webp",
+  "alt": "Cortical population under the synchronized and desynchronized states in the rat bran under urethane"
+ },
+ {
+  "src": "/media/whole-cell-vs-lif-c24692.webp",
+  "alt": "Whole cell in vitro recording (black) from a pyramidal cortical and an integrate-and-fire neuron in response to a fluctuating current."
+ },
+ {
+  "src": "/media/wm-sustained-activity-neuron-w-task-dess-43204e.webp",
+  "alt": "Post-stimulus time histogram of a neuron in the mouse frontal cortex during a delayed-reponse task (from Ona-Jodar et al 2024)"
+ },
+ {
+  "src": "/media/bump-with-serial-bias-stein-etal-2020-a1b79e.webp",
+  "alt": "Ring model bump activity in two consecutive trials show the serial bias (from Stein et al 2020)"
+ }
+]

@@ -1,0 +1,101 @@
+---
+import Base from '../layouts/Base.astro';
+import pubs from '../data/publications.json';
+
+const years = [...new Set(pubs.map((p) => p.year))].sort((a, b) => b - a);
+// Highlight the group leaders' names in author lists
+const lead = /(Albert Compte|Compte A\.?|Jaime de la Rocha|de la Rocha J\.?|Carles Sindreu|Carlos Sindreu|Sindreu C\.?|Hernando Mart[ií]nez[- ]Vergara)/g;
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const hl = (s: string) => esc(s).replace(lead, '<b>$1</b>');
+const minY = Math.min(...years), maxY = Math.max(...years);
+---
+<Base title="Publications" description="Publications of the Brain Circuits and Behavior Lab, IDIBAPS Barcelona, from 1996 to today.">
+  <header class="page-hero">
+    <div class="grid-bg"></div>
+    <div class="container">
+      <p class="kicker"><span class="num">P</span> Publications</p>
+      <h1>{pubs.length} papers, {maxY - minY + 1} years</h1>
+      <p class="lead">Journal articles and preprints from the lab’s groups, newest first.</p>
+      <div class="tools">
+        <label class="search">
+          <span class="visually-hidden">Search publications</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="Search title, author or journal" autocomplete="off" />
+        </label>
+        <p class="count mono" aria-live="polite"><span id="n">{pubs.length}</span> shown</p>
+      </div>
+      <div class="spark" aria-hidden="true">
+        {years.slice().reverse().map((y) => {
+          const c = pubs.filter((p) => p.year === y).length;
+          return <a href={`#y${y}`} title={`${y}: ${c}`} style={`--h:${c}`}><span></span></a>;
+        })}
+      </div>
+    </div>
+  </header>
+
+  <section class="tight">
+    <div class="container">
+      {years.map((y) => (
+        <div class="year" id={`y${y}`}>
+          <h2 class="y mono">{y}</h2>
+          <ol class="list">
+            {pubs.filter((p) => p.year === y).map((p) => (
+              <li class="pub" data-text={`${p.title} ${p.authors} ${p.venue}`.toLowerCase()}>
+                <h3>{p.url ? <a href={p.url}>{p.title}</a> : p.title}</h3>
+                <p class="authors" set:html={hl(p.authors)} />
+                <p class="venue mono">
+                  {p.preprint && <span class="chip accent">Preprint</span>}
+                  <span>{p.venue}</span>
+                  {p.doi && <a class="doi" href={`https://doi.org/${p.doi}`}>doi:{p.doi}</a>}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ))}
+      <p id="empty" class="muted" hidden>No publications match that search.</p>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const q = document.getElementById('q') as HTMLInputElement;
+  const n = document.getElementById('n')!;
+  const empty = document.getElementById('empty')!;
+  q.addEventListener('input', () => {
+    const v = q.value.trim().toLowerCase();
+    let shown = 0;
+    document.querySelectorAll<HTMLElement>('.pub').forEach((li) => {
+      const ok = !v || (li.dataset.text || '').includes(v);
+      li.hidden = !ok; if (ok) shown++;
+    });
+    document.querySelectorAll<HTMLElement>('.year').forEach((y) => { y.hidden = !y.querySelector('.pub:not([hidden])'); });
+    n.textContent = String(shown);
+    empty.hidden = shown > 0;
+  });
+</script>
+
+<style>
+  .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 28px; }
+  .search { display: flex; align-items: center; gap: 10px; padding: 0 16px; height: 48px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); width: min(480px, 100%); color: var(--muted); }
+  .search:focus-within { border-color: var(--accent); }
+  .search input { flex: 1; border: 0; background: transparent; color: var(--text); font: inherit; outline: none; }
+  .count { font-size: .8rem; color: var(--muted); margin: 0; }
+  .spark { display: flex; align-items: flex-end; gap: 3px; height: 56px; margin-top: 32px; max-width: 720px; }
+  .spark a { flex: 1; height: 100%; display: flex; align-items: flex-end; }
+  .spark span { display: block; width: 100%; height: calc(var(--h) * 10%); min-height: 3px; background: var(--line-strong); border-radius: 2px; transition: background .2s; }
+  .spark a:hover span { background: var(--accent); }
+  .year { display: grid; grid-template-columns: 120px 1fr; gap: 24px; margin-bottom: 24px; scroll-margin-top: 100px; }
+  .y { font-size: 1.6rem; color: var(--accent); margin: 18px 0 0; position: sticky; top: 96px; align-self: start; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .pub { padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .pub h3 { font-family: var(--font-body); font-weight: 600; font-size: 1.05rem; letter-spacing: 0; line-height: 1.4; margin: 0 0 .35em; }
+  .pub h3 a { text-decoration: none; color: var(--text); }
+  .pub h3 a:hover { color: var(--accent-ink); text-decoration: underline; }
+  .authors { font-size: .92rem; color: var(--muted); margin: 0 0 .35em; }
+  .authors :global(b) { color: var(--text); font-weight: 600; }
+  .venue { font-size: .78rem; color: var(--faint); margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+  .doi { color: var(--faint); text-decoration: none; }
+  .doi:hover { color: var(--accent-ink); }
+  @media (max-width: 760px) { .year { grid-template-columns: 1fr; gap: 0; } .y { position: static; } }
+</style>

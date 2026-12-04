@@ -1,0 +1,125 @@
+---
+import Base from '../../layouts/Base.astro';
+import people from '../../data/people.json';
+import extra from '../../data/people-extra.json';
+
+const groupOf = (role: string) => {
+  const r = role.toLowerCase();
+  if (r.includes('principal') || r.includes('cajal') || r.includes('research scientist')) return 'Group leaders & scientists';
+  if (r.includes('postdoc')) return 'Postdocs';
+  if (r.includes('phd') || r.includes('msc')) return 'Students';
+  return 'Technical & management';
+};
+const order = ['Group leaders & scientists', 'Postdocs', 'Students', 'Technical & management'];
+const grouped = order.map((g) => ({ name: g, members: people.filter((p) => groupOf(p.role) === g) }));
+const initials = (n: string) => n.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('');
+---
+<Base title="People" description="Members, alumni and collaborators of the Brain Circuits and Behavior Lab at IDIBAPS, Barcelona.">
+  <header class="page-hero">
+    <div class="grid-bg"></div>
+    <div class="container">
+      <p class="kicker"><span class="num">P</span> People</p>
+      <h1>The people behind the lab</h1>
+      <p class="lead">Physicists, biologists, engineers, mathematicians, computer scientists and psychologists, working across three groups.</p>
+      <div class="filters" role="group" aria-label="Filter members">
+        <button class="chip-btn" aria-pressed="true" data-filter="all">Everyone <span>{people.length}</span></button>
+        {grouped.map((g) => (
+          <button class="chip-btn" aria-pressed="false" data-filter={g.name}>{g.name} <span>{g.members.length}</span></button>
+        ))}
+      </div>
+    </div>
+  </header>
+
+  <section class="tight">
+    <div class="container">
+      {grouped.map((g) => (
+        <div class="block" data-group={g.name}>
+          <h2 class="g-title"><span class="mono">{String(g.members.length).padStart(2, '0')}</span> {g.name}</h2>
+          <ul class="grid">
+            {g.members.map((p) => (
+              <li>
+                <a class="person" href={`/people/${p.slug}/`}>
+                  <div class="ph">
+                    {p.photo ? <img src={p.photo} alt="" loading="lazy" /> : <span class="ini" aria-hidden="true">{initials(p.name)}</span>}
+                  </div>
+                  <div class="info">
+                    <h3>{p.name}</h3>
+                    <p class="role mono">{p.role}</p>
+                  </div>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="container two">
+      <div>
+        <p class="kicker"><span class="num">A</span> Alumni</p>
+        <h2>Where they went next</h2>
+        <ul class="list">
+          {extra.alumni.map((a) => (
+            <li>
+              {a.link ? <a href={a.link}>{a.name}</a> : <strong>{a.name}</strong>}
+              {a.now && <span class="muted">{a.now}</span>}
+              <span class="mono was">{a.was}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <p class="kicker"><span class="num">C</span> Collaborators</p>
+        <h2>Who we work with</h2>
+        <ul class="list">
+          {extra.collaborators.map((c) => (
+            <li>
+              {c.link ? <a href={c.link}>{c.name}</a> : <strong>{c.name}</strong>}
+              <span class="muted">{c.where}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const btns = document.querySelectorAll<HTMLButtonElement>('.chip-btn');
+  const blocks = document.querySelectorAll<HTMLElement>('.block');
+  btns.forEach((b) => b.addEventListener('click', () => {
+    btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    const f = b.dataset.filter;
+    blocks.forEach((bl) => { bl.hidden = f !== 'all' && bl.dataset.group !== f; });
+  }));
+</script>
+
+<style>
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+  .chip-btn { font: inherit; font-size: .88rem; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line-strong); background: transparent; color: var(--muted); cursor: pointer; }
+  .chip-btn span { font-family: var(--font-mono); font-size: .75rem; opacity: .7; margin-left: 4px; }
+  .chip-btn[aria-pressed='true'] { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .block { margin-bottom: 56px; }
+  .g-title { font-size: 1.3rem; display: flex; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--line); margin-bottom: 24px; }
+  .g-title .mono { font-size: .8rem; color: var(--accent); font-weight: 400; }
+  .grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 24px 20px; }
+  .person { display: block; text-decoration: none; color: var(--text); }
+  .ph { aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; background: var(--surface-2); border: 1px solid var(--line); position: relative; }
+  .ph img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05); transition: filter .4s, transform .6s; }
+  .person:hover .ph img { filter: none; transform: scale(1.03); }
+  .ph::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 0 var(--accent); transition: box-shadow .3s; }
+  .person:hover .ph::after { box-shadow: inset 0 0 0 2px var(--accent); }
+  .ini { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-display); font-size: 2.4rem; color: var(--faint); }
+  .info h3 { font-size: 1.02rem; margin: 12px 0 2px; }
+  .role { font-size: .74rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 0; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { padding: 12px 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 2px; font-size: .95rem; }
+  .list a, .list strong { font-weight: 600; text-decoration: none; color: var(--text); }
+  .list a:hover { color: var(--accent-ink); }
+  .list .muted { font-size: .9rem; }
+  .was { font-size: .7rem; text-transform: uppercase; letter-spacing: .04em; color: var(--accent-ink); }
+  @media (max-width: 900px) { .two { grid-template-columns: 1fr; } .grid { grid-template-columns: repeat(2, 1fr); } }
+</style>

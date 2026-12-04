@@ -1,0 +1,268 @@
+---
+import Base from '../layouts/Base.astro';
+import TraceField from '../components/TraceField.astro';
+import NewsCard from '../components/NewsCard.astro';
+import { groups, site } from '../data/site';
+import people from '../data/people.json';
+import news from '../data/news.json';
+import slides from '../data/home-slides.json';
+
+const latest = news.slice(0, 6);
+const pis = Object.fromEntries(people.map((p) => [p.slug, p]));
+const counts = {
+  members: people.length,
+  news: news.length,
+};
+---
+<Base>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="field"><TraceField channels={18} /></div>
+    <div class="veil"></div>
+    <div class="container hero-inner">
+      <p class="kicker plain"><span class="dot"></span> IDIBAPS · Barcelona</p>
+      <h1>Brain Circuits <br />and <span class="accent">Behavior</span> Lab</h1>
+      <p class="lead">
+        We want to understand the neuronal network mechanisms behind two cognitive functions, <strong>perceptual decision making</strong> and <strong>working memory</strong>, and how they
+        change in brain disorders such as autoimmune synaptopathies.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="/research/">Explore our research</a>
+        <a class="btn" href="/people/">Meet the team</a>
+      </div>
+    </div>
+    <div class="container">
+      <ul class="groups">
+        {groups.map((g, i) => (
+          <li>
+            <a href={g.url}>
+              <span class="mono idx">0{i + 1}</span>
+              <span class="g-name">{g.name}</span>
+              <span class="g-pi">led by {g.pi}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section>
+    <div class="container approach">
+      <div class="reveal">
+        <p class="kicker"><span class="num">01</span> How we work</p>
+        <h2>Experiments and theory, <br />in humans and animals</h2>
+      </div>
+      <div class="reveal prose-col">
+        <p class="lead">
+          We combine experimental and computational methods. We use behavioral tasks that can be adapted
+          for humans and animals, and mathematical models to characterize behavior and to interpret neural
+          recordings, from EEG and fMRI in humans to intracranial recordings in animals.
+        </p>
+        <p class="muted">
+          The team brings together researchers trained in biomedicine, bioengineering, physics, mathematics,
+          computer science and psychology.
+        </p>
+        <div class="stats mono">
+          <div><b>3</b><span>groups</span></div>
+          <div><b>{counts.members}</b><span>lab members</span></div>
+          <div><b>~20</b><span>labs in BARCCSYN</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="reel reveal" aria-label="Images from the lab">
+      <div class="reel-track">
+        {slides.map((s) => (
+          <figure>
+            <img src={s.src} alt={s.alt} loading="lazy" />
+            <figcaption>{s.alt}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- GROUPS -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker"><span class="num">02</span> Three groups, one lab</p>
+          <h2>A merged laboratory</h2>
+        </div>
+        <p>The lab is the result of a merge between three IDIBAPS groups that share space, equipment, lab meetings and ideas.</p>
+      </div>
+      <div class="group-cards">
+        {groups.map((g) => {
+          const pi = pis[g.piSlug];
+          return (
+            <article class="card group-card reveal">
+              {pi?.photo && <img src={pi.photo} alt={pi.name} loading="lazy" />}
+              <div class="gc-body">
+                <p class="mono gc-kick">{g.pi}</p>
+                <h3>{g.name}</h3>
+                <p class="muted">{g.blurb}</p>
+                <div class="gc-links">
+                  {pi && <a class="arrow-link" href={`/people/${pi.slug}/`}>Profile</a>}
+                  <a class="arrow-link" href={g.url}>Group page</a>
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker"><span class="num">03</span> Research</p>
+          <h2>Two questions at the core</h2>
+        </div>
+        <a class="arrow-link" href="/research/">All research projects</a>
+      </div>
+      <div class="themes">
+        <a class="card theme reveal" href="/research/#decisions">
+          <div class="theme-art decisions" aria-hidden="true">
+            <svg viewBox="0 0 400 160" preserveAspectRatio="none">
+              <path d="M0 80 C 60 80, 90 70, 130 60 S 220 20, 400 18" />
+              <path d="M0 80 C 60 82, 90 92, 130 100 S 220 140, 400 142" />
+              <path class="dv" d="M0 80 L20 78 L40 84 L60 72 L80 76 L100 64 L120 70 L140 55 L160 60 L180 44 L200 50 L220 34 L240 30 L260 22 L280 20" />
+              <line x1="0" x2="400" y1="18" y2="18" class="bound" />
+              <line x1="0" x2="400" y1="142" y2="142" class="bound" />
+            </svg>
+          </div>
+          <div class="theme-body">
+            <p class="mono chip accent">Perception</p>
+            <h3>The neural mechanisms of perceptual decision making</h3>
+            <p class="muted">How is sensory evidence integrated over time? How do expectations and recent experience bias what we perceive, and how is perception altered in disease?</p>
+          </div>
+        </a>
+        <a class="card theme reveal" href="/research/#working-memory">
+          <div class="theme-art memory" aria-hidden="true">
+            <svg viewBox="0 0 400 160" preserveAspectRatio="none">
+              {Array.from({ length: 9 }, (_, i) => (
+                <path class="ring" d={`M0 ${150 - i * 2} C 120 ${150 - i * 2}, 150 ${40 + i * 4}, 200 ${30 + i * 3} S 280 ${150 - i * 2}, 400 ${150 - i * 2}`} />
+              ))}
+            </svg>
+          </div>
+          <div class="theme-body">
+            <p class="mono chip accent">Memory</p>
+            <h3>The neural circuitry of working memory</h3>
+            <p class="muted">How do previous memories and distractors interfere with what we hold in mind, and what goes wrong in anti-NMDAR encephalitis and schizophrenia?</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <p class="kicker"><span class="num">04</span> News</p>
+          <h2>Lately in the lab</h2>
+        </div>
+        <a class="arrow-link" href="/news/">All {counts.news} stories</a>
+      </div>
+      <div class="news-grid">
+        {latest.map((n, i) => <NewsCard item={n} big={i === 0} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section>
+    <div class="container community">
+      <div class="reveal">
+        <p class="kicker"><span class="num">05</span> Where we are</p>
+        <h2>Part of a clinical research center, and of a city-wide community</h2>
+      </div>
+      <div class="reveal">
+        <p>
+          Our group belongs to the <a href={site.links.area}>Clinical and Experimental Neuroscience</a> research area of
+          <a href={site.links.idibaps}>IDIBAPS</a>, a clinical research center in Barcelona associated with the University of
+          Barcelona and the Hospital Clínic.
+        </p>
+        <p>
+          We are also an active node of the <a href={site.links.barccsyn}>Barcelona Computational, Cognitive and Systems Neuroscience</a>
+          (BARCCSYN) community, which brings together around twenty laboratories across the city’s institutions.
+        </p>
+        <div class="cta">
+          <a class="btn" href="/contact/">How to find us</a>
+          <a class="btn" href="/resources/">Data, code and talks</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero { position: relative; min-height: min(100svh, 920px); padding: 150px 0 40px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; isolation: isolate; border-bottom: 1px solid var(--line); }
+  .field { position: absolute; inset: 0; z-index: -2; opacity: .9; }
+  .veil { position: absolute; inset: 0; z-index: -1; background:
+      radial-gradient(ellipse 70% 60% at 22% 45%, var(--bg) 25%, transparent 75%),
+      linear-gradient(to bottom, transparent 60%, var(--bg) 100%); }
+  .hero-inner { position: relative; }
+  .hero h1 { max-width: 12ch; margin-bottom: .35em; }
+  .hero .accent { color: var(--accent); }
+  .hero .lead { max-width: 52ch; color: var(--text); opacity: .86; }
+  .hero .lead strong { font-weight: 600; color: var(--text); }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); animation: pulse 2s infinite; }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 8px transparent; } }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .groups { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .groups a { display: flex; flex-direction: column; gap: 2px; padding: 18px 22px; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(8px); text-decoration: none; color: var(--text); height: 100%; transition: background .2s; }
+  .groups a:hover { background: var(--surface); color: var(--text); }
+  .idx { color: var(--accent); font-size: .75rem; }
+  .g-name { font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; }
+  .g-pi { color: var(--muted); font-size: .9rem; }
+
+  .approach { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: start; }
+  .stats { display: flex; gap: 36px; margin-top: 28px; flex-wrap: wrap; }
+  .stats b { display: block; font-family: var(--font-display); font-size: 2.4rem; font-weight: 600; color: var(--text); line-height: 1; }
+  .stats span { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  .reel { margin-top: 64px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; scrollbar-width: thin; scroll-padding: 0 var(--gutter); }
+  .reel-track { display: flex; gap: 16px; width: max-content; padding: 0 var(--gutter); }
+  .reel figure { margin: 0; width: clamp(260px, 34vw, 440px); scroll-snap-align: start; }
+  .reel img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius-sm); border: 1px solid var(--line); background: #fff; }
+  .reel figcaption { font-size: .84rem; color: var(--muted); margin-top: 8px; line-height: 1.45; }
+
+  .group-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .group-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; filter: grayscale(1) contrast(1.05); transition: filter .4s; }
+  .group-card:hover img { filter: none; }
+  .gc-body { padding: 22px; }
+  .gc-kick { font-size: .75rem; color: var(--accent-ink); margin-bottom: .4em; text-transform: uppercase; letter-spacing: .06em; }
+  .gc-links { display: flex; gap: 20px; }
+
+  .themes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .theme-art { height: 170px; background: var(--surface-2); border-bottom: 1px solid var(--line); }
+  .theme-art svg { width: 100%; height: 100%; }
+  .theme-art path, .theme-art line { fill: none; stroke: var(--line-strong); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+  .theme-art .dv { stroke: var(--accent); stroke-width: 2.2; stroke-dasharray: 600; stroke-dashoffset: 600; transition: stroke-dashoffset 1.6s ease; }
+  .theme-art .bound { stroke: var(--mint); stroke-dasharray: 4 6; }
+  .theme:hover .dv, .theme.in .dv { stroke-dashoffset: 0; }
+  .theme-art .ring { stroke: var(--mint); opacity: .5; }
+  .theme-art .ring:nth-child(5) { stroke: var(--accent); opacity: 1; stroke-width: 2.2; }
+  .theme-body { padding: 24px; }
+  .theme-body .chip { margin-bottom: 12px; }
+
+  .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+  .community { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; }
+
+  @media (max-width: 900px) {
+    .groups, .group-cards, .news-grid { grid-template-columns: 1fr; }
+    .approach, .themes, .community { grid-template-columns: 1fr; }
+    .hero { padding-top: 120px; }
+    .field { opacity: .4; }
+    .veil { background: linear-gradient(to bottom, transparent 70%, var(--bg) 100%); }
+  }
+  @media (min-width: 901px) and (max-width: 1100px) {
+    .news-grid { grid-template-columns: 1fr 1fr; }
+  }
+</style>

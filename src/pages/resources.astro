@@ -1,0 +1,189 @@
+---
+import Base from '../layouts/Base.astro';
+
+const datasets = [
+  {
+    title: 'Response outcomes gate the impact of expectations on perceptual decisions',
+    authors: 'Ainhoa Hermoso-Mendizabal, Alexandre Hyafil, Pavel Ernesto Rueda-Orozco, Santiago Jaramillo, David Robbe, Jaime de la Rocha',
+    venue: 'Nature Communications 11, 1057 (2020)',
+    data: 'https://osf.io/mktdb/',
+    what: 'Data and analysis code',
+  },
+  {
+    title: 'Proactive and reactive accumulation-to-bound processes compete during perceptual decisions',
+    url: 'https://www.nature.com/articles/s41467-021-27302-8',
+    authors: 'Lluís Hernández-Navarro, Ainhoa Hermoso-Mendizabal, Daniel Duque, Jaime de la Rocha*, Alexandre Hyafil* (*equal contribution)',
+    venue: 'Nature Communications 12, 1–15 (2021)',
+    data: 'https://osf.io/3qe59/overview',
+    what: 'Data and analysis code',
+  },
+  {
+    title: 'Rapid, systematic updating of movement by accumulated decision evidence',
+    url: 'https://www.nature.com/articles/s41467-024-53586-7',
+    authors: 'Manuel Molano-Mazón+, Alexandre Garcia-Duran+, Jordi Pastor-Ciurana+, Lluís Hernández-Navarro, Lejla Bektic, Debora Lombardo, Jaime de la Rocha*, Alexandre Hyafil*',
+    venue: 'Nature Communications 15, 10583 (2024)',
+    data: 'https://osf.io/794vk/overview',
+    what: 'Rodent and human data, and code',
+  },
+  {
+    title: 'NMDA receptor hypofunction and working memory: effects beyond memory maintenance',
+    url: 'https://doi.org/10.1016/j.biopsych.2026.09.002',
+    authors: 'Albert Compte, Tíffany Oña-Jodar, Balma Serrano-Porcar, Jaime de la Rocha',
+    venue: 'Biological Psychiatry (2026)',
+    data: 'https://osf.io/8dp65/overview',
+    what: 'Mouse behavioral data for the two working memory tasks under NMDA receptor blockade',
+  },
+];
+
+const talks = [
+  { who: 'Balma Serrano', title: 'The Training Village: An open platform for continuous testing of rodents in cognitive tasks', where: 'The Behavioral Forum 2026', url: 'https://www.youtube.com/watch?v=LQV3-2KFybo' },
+  { who: 'Albert Compte', title: 'Neural circuits of visuospatial working memory', where: 'Invited talk, Cosyne 2022 main meeting (Lisbon, Portugal)', url: 'https://youtu.be/DvsflwKOWs0?t=1036' },
+  { who: 'Albert Compte', title: 'Attractor network models in computational psychiatry', where: 'Methods in Computational Neuroscience Summer School 2022, Marine Biological Laboratory (Woods Hole MA, USA)', url: 'https://shorturl.at/acgnE' },
+  { who: 'Heike Stein', title: 'Modeling working memory deficits in people with schizophrenia', where: 'Mini-symposium, International Conference on Mathematical Neuroscience (ICMNS) 2022', url: 'https://youtu.be/79MZ_H1Ot4g' },
+  { who: 'Albert Compte', title: 'Neural mechanisms of serial dependence in the prefrontal cortex', where: 'Attention, Perception and Temporal Context (APTC) Webinar 2021', url: 'https://youtu.be/kpoFoPAyrB4?list=PLd11O9rJl7-luO7m9nWa4ospjSxVHGCVi', extra: { label: 'APTC 2021', url: 'https://aptc2021.github.io/' } },
+  { who: 'Albert Compte', title: 'Synaptic basis of reduced serial dependence in anti-NMDAR encephalitis and schizophrenia', where: 'Transcontinental Computational Psychiatry Workgroup seminar series 2020', url: 'https://shorturl.at/ahqu3' },
+  { who: 'Tíffany Oña', title: 'History biases and working memory mechanisms alternate but do not interact in a rodent 2AFC task', where: 'Virtual Working Memory Symposium 2020', url: null },
+  { who: 'Joao Barbosa', title: 'Serial biases in working memory decrease with structural connectivity decline during healthy ageing', where: 'Virtual Working Memory Symposium 2020', url: 'https://youtu.be/dkFhOdXSvRo' },
+  { who: 'Joao Barbosa', title: 'The interaction between persistent activity and ‘activity-silent’ traces in working memory', where: 'Neuromatch 2020', url: 'https://youtu.be/oKn2GYgQUCk' },
+  { who: 'Joao Barbosa and Genís Prat', title: 'From mathematical models of single neurons to behavior', where: 'Outreach talk, University of Barcelona 2018', url: 'https://youtu.be/J1HzhnjUhsc' },
+];
+
+const code = [
+  { name: 'Training Village', desc: 'Continuous testing of rodents in cognitive tasks.', url: 'https://braincircuitsbehaviorlab.github.io/village/', tag: 'Hardware + software' },
+  { name: 'StimuliApp', desc: 'A free app to create psychophysical tests with precise timing on iOS and iPadOS devices.', url: 'https://github.com/marinraf/StimuliApp', tag: 'iOS app' },
+  { name: 'NeuroGym', desc: 'An open resource for developing and sharing neuroscience tasks.', url: 'https://github.com/neurogym/neurogym', tag: 'Python', paper: 'https://psyarxiv.com/aqc9n/' },
+];
+
+const learning = [
+  { name: 'Online Resources for Systems and Computational Neuroscience', by: 'Simons Foundation', url: 'https://www.simonsfoundation.org/collaborations/global-brain/online-resources-for-systems-and-computational-neuroscience/' },
+];
+
+const funding = [
+  { name: 'Funding schemes and opportunities for postdoctoral fellowships', by: 'Dieter Lukas, Juan Quintana, Aziz Khan', url: 'https://asntech.github.io/postdoc-funding-schemes/' },
+  { name: 'Travel funding opportunities for postdocs', by: 'Lotte de Winde and Aziz Khan', url: 'https://asntech.github.io/postdoc-funding-schemes/travel-grants/' },
+  { name: 'NARSAD Young Investigator Grants', by: 'Brain & Behavior Research Foundation', url: 'https://www.bbrfoundation.org/grants-prizes/narsad-young-investigator-grants' },
+  { name: 'Grants and fellowships for graduate students', by: 'Johns Hopkins University', url: 'https://research.jhu.edu/rdt/funding-opportunities/graduate/' },
+  { name: 'Postdoctoral funding opportunities', by: 'Johns Hopkins University', url: 'https://research.jhu.edu/rdt/funding-opportunities/postdoctoral/' },
+  { name: 'Early-career funding opportunities', by: 'Johns Hopkins University', url: 'https://research.jhu.edu/rdt/funding-opportunities/early-career/' },
+];
+---
+<Base title="Resources" description="Open datasets, code, recorded talks and useful links from the Brain Circuits and Behavior Lab.">
+  <header class="page-hero">
+    <div class="grid-bg"></div>
+    <div class="container">
+      <p class="kicker"><span class="num">O</span> Resources</p>
+      <h1>Open data, code and talks</h1>
+      <p class="lead">What we share: datasets behind our papers, tools we build, recorded talks, and links we find useful.</p>
+      <nav class="jump mono" aria-label="On this page">
+        <a href="#data">Datasets</a><a href="#code">Code</a><a href="#talks">Talks</a><a href="#links">Courses & funding</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="data" class="tight">
+    <div class="container">
+      <h2 class="h"><span class="mono">01</span> Lab datasets</h2>
+      <div class="data-grid">
+        {datasets.map((d) => (
+          <article class="card data reveal">
+            <p class="mono src">{d.venue}</p>
+            <h3>{d.url ? <a href={d.url}>{d.title}</a> : d.title}</h3>
+            <p class="muted small">{d.authors}</p>
+            <a class="btn dl" href={d.data}>
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              {d.what} · OSF
+            </a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section id="code" class="tight band">
+    <div class="container">
+      <h2 class="h"><span class="mono">02</span> Code repositories contributed by the lab</h2>
+      <div class="code-grid">
+        {code.map((c) => (
+          <a class="card code reveal" href={c.url}>
+            <p class="mono tag">{c.tag}</p>
+            <h3>{c.name}</h3>
+            <p class="muted">{c.desc}</p>
+            <p class="mono url">{c.url.replace(/^https?:\/\//, '')}</p>
+          </a>
+        ))}
+      </div>
+      <p class="muted small more">NeuroGym is described in <a href="https://psyarxiv.com/aqc9n/">this preprint</a>. More of our code lives on <a href="https://github.com/BrainCircuitsBehaviorLab">GitHub</a>.</p>
+    </div>
+  </section>
+
+  <section id="talks" class="tight">
+    <div class="container">
+      <h2 class="h"><span class="mono">03</span> Talks and seminars by lab members</h2>
+      <ol class="talks">
+        {talks.map((t) => (
+          <li class="reveal">
+            <span class="play" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></svg>
+            </span>
+            <div>
+              <h3>{t.url ? <a href={t.url}>{t.title}</a> : t.title}</h3>
+              <p class="muted small"><strong>{t.who}</strong> · {t.where}{t.extra && <> · <a href={t.extra.url}>{t.extra.label}</a></>}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section id="links" class="tight band">
+    <div class="container two">
+      <div>
+        <h2 class="h"><span class="mono">04</span> Courses, seminars, lectures</h2>
+        <ul class="links">
+          {learning.map((l) => <li><a href={l.url}>{l.name}</a><span class="muted small">{l.by}</span></li>)}
+        </ul>
+      </div>
+      <div>
+        <h2 class="h"><span class="mono">05</span> Funding schemes</h2>
+        <ul class="links">
+          {funding.map((l) => <li><a href={l.url}>{l.name}</a><span class="muted small">{l.by}</span></li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+  .jump a { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; text-decoration: none; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line-strong); color: var(--muted); }
+  .jump a:hover { color: var(--text); border-color: var(--accent); }
+  .h { font-size: clamp(1.4rem, 2.6vw, 1.9rem); display: flex; gap: 14px; align-items: baseline; margin-bottom: 28px; }
+  .h .mono { font-size: .85rem; color: var(--accent); font-weight: 400; }
+  .small { font-size: .9rem; }
+  .data-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .data { padding: 24px; display: flex; flex-direction: column; }
+  .data .src { font-size: .74rem; color: var(--accent-ink); text-transform: uppercase; letter-spacing: .05em; }
+  .data h3 { font-size: 1.15rem; }
+  .data h3 a { text-decoration: none; color: var(--text); }
+  .data h3 a:hover { color: var(--accent-ink); }
+  .dl { margin-top: auto; align-self: flex-start; font-size: .85rem; }
+  .code-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .code { padding: 24px; }
+  .code .tag { font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--mint); }
+  .code h3 { font-size: 1.4rem; }
+  .code .url { font-size: .78rem; color: var(--faint); margin: 0; word-break: break-all; }
+  .more { margin-top: 20px; }
+  .talks { list-style: none; margin: 0; padding: 0; }
+  .talks li { display: grid; grid-template-columns: 40px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .play { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); }
+  .talks h3 { font-family: var(--font-body); font-size: 1.05rem; letter-spacing: 0; font-weight: 600; margin: 4px 0 .3em; }
+  .talks h3 a { text-decoration: none; color: var(--text); }
+  .talks h3 a:hover { color: var(--accent-ink); text-decoration: underline; }
+  .talks p { margin: 0; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .links { list-style: none; margin: 0; padding: 0; }
+  .links li { padding: 14px 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; }
+  .links a { font-weight: 600; text-decoration: none; color: var(--text); }
+  .links a:hover { color: var(--accent-ink); }
+  @media (max-width: 900px) { .data-grid, .code-grid, .two { grid-template-columns: 1fr; } }
+</style>

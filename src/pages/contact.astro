@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+const { lat, lng } = site.map;
+const bbox = [lng - 0.006, lat - 0.0035, lng + 0.006, lat + 0.0035].join(',');
+---
+<Base title="Contact" description="How to reach the Brain Circuits and Behavior Lab at IDIBAPS, Barcelona.">
+  <header class="page-hero">
+    <div class="grid-bg"></div>
+    <div class="container">
+      <p class="kicker"><span class="num">C</span> Contact</p>
+      <h1>Come and see us in Barcelona</h1>
+      <p class="lead">We are in the Eixample, next to the Hospital Clínic, across two buildings of IDIBAPS.</p>
+    </div>
+  </header>
+
+  <section class="tight">
+    <div class="container grid">
+      <div class="cards">
+        <article class="card c">
+          <p class="mono lbl">Email</p>
+          <p class="big"><a href={`mailto:${site.email}`}>{site.email}</a></p>
+          <p class="muted small">For questions about a specific project, write to the person directly: their address is on the <a href="/people/">People</a> page.</p>
+        </article>
+        <article class="card c">
+          <p class="mono lbl">Main building</p>
+          <p>{site.address.main.map((l) => (<>{l}<br /></>))}</p>
+        </article>
+        <article class="card c">
+          <p class="mono lbl">Rostower building</p>
+          <p>{site.address.rostower.map((l) => (<>{l}<br /></>))}</p>
+        </article>
+        <article class="card c">
+          <p class="mono lbl">Institution</p>
+          <p class="small">{site.address.org}</p>
+          <a href={site.links.idibaps}><img class="hr" src="/media/idibaps-eu-project-act-scale-88cc8d.webp" alt="IDIBAPS" width="315" height="262" loading="lazy" /></a>
+          <p class="small muted">The Brain Circuits and Behavior Lab is a member of <a href={site.links.barccsyn}>BARCCSYN</a>.</p>
+        </article>
+      </div>
+      <div class="map card">
+        <iframe
+          title="Map of the Centre Esther Koplowitz, IDIBAPS"
+          src={`https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lng}`}
+          loading="lazy"></iframe>
+        <a class="mono open" href={`https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=17/${lat}/${lng}`}>Open larger map</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; align-items: stretch; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .c { padding: 22px; }
+  .c:first-child { grid-column: 1 / -1; }
+  .lbl { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-ink); margin-bottom: .6em; }
+  .big { font-family: var(--font-display); font-size: clamp(1.1rem, 2.2vw, 1.5rem); font-weight: 600; word-break: break-word; }
+  .big a { text-decoration: none; }
+  .small { font-size: .9rem; }
+  .hr { width: 90px; background: #fff; border-radius: 10px; padding: 6px; margin: 8px 0 12px; }
+  .map { position: relative; min-height: 420px; }
+  .map iframe { width: 100%; height: 100%; min-height: 420px; border: 0; display: block; filter: saturate(.8); }
+  :global(:root:not([data-theme='light'])) .map iframe { filter: invert(.92) hue-rotate(180deg) saturate(.6) brightness(.9); }
+  .open { position: absolute; right: 12px; bottom: 12px; font-size: .75rem; background: var(--surface); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line-strong); text-decoration: none; }
+  @media (max-width: 900px) { .grid, .cards { grid-template-columns: 1fr; } }
+</style>

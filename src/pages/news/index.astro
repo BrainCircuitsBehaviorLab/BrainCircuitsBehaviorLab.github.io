@@ -1,0 +1,85 @@
+---
+import Base from '../../layouts/Base.astro';
+import news from '../../data/news.json';
+
+const years = [...new Set(news.map((n) => n.date.slice(0, 4)))];
+const tags = [...new Set(news.flatMap((n) => n.tags))].sort();
+const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+---
+<Base title="News" description="News from the Brain Circuits and Behavior Lab: theses, papers, outreach, conferences and lab life.">
+  <header class="page-hero">
+    <div class="grid-bg"></div>
+    <div class="container">
+      <p class="kicker"><span class="num">N</span> News</p>
+      <h1>Lab log</h1>
+      <p class="lead">Defenses, papers, outreach, meetings and life in the lab since 2018.</p>
+      <div class="filters" role="group" aria-label="Filter by topic">
+        <button class="chip-btn" aria-pressed="true" data-tag="all">All</button>
+        {tags.map((t) => <button class="chip-btn" aria-pressed="false" data-tag={t}>{t}</button>)}
+      </div>
+    </div>
+  </header>
+
+  <section class="tight">
+    <div class="container">
+      {years.map((y) => (
+        <div class="year" data-year={y}>
+          <h2 class="y mono">{y}</h2>
+          <ol class="items">
+            {news.filter((n) => n.date.startsWith(y)).map((n) => (
+              <li data-tags={n.tags.join(' ')}>
+                <a class="row" href={`/news/${n.slug}/`}>
+                  <time class="mono" datetime={n.date}>{fmt(n.date)}</time>
+                  <div class="txt">
+                    <h3>{n.title}</h3>
+                    {n.summary && <p class="muted">{n.summary}</p>}
+                    <p class="tags">{n.tags.map((t) => <span class="chip">{t}</span>)}</p>
+                  </div>
+                  <div class="th">{n.image && <img src={n.image} alt="" loading="lazy" />}</div>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<script>
+  const btns = document.querySelectorAll<HTMLButtonElement>('.chip-btn');
+  btns.forEach((b) => b.addEventListener('click', () => {
+    btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    const t = b.dataset.tag!;
+    document.querySelectorAll<HTMLElement>('.items li').forEach((li) => {
+      li.hidden = t !== 'all' && !(li.dataset.tags || '').split(' ').includes(t);
+    });
+    document.querySelectorAll<HTMLElement>('.year').forEach((y) => {
+      y.hidden = !y.querySelector('li:not([hidden])');
+    });
+  }));
+</script>
+
+<style>
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+  .chip-btn { font: inherit; font-family: var(--font-mono); font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; padding: 7px 13px; border-radius: 999px; border: 1px solid var(--line-strong); background: transparent; color: var(--muted); cursor: pointer; }
+  .chip-btn[aria-pressed='true'] { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .year { display: grid; grid-template-columns: 120px 1fr; gap: 24px; margin-bottom: 40px; }
+  .y { font-size: 1.6rem; color: var(--accent); margin: 18px 0 0; position: sticky; top: 96px; align-self: start; }
+  .items { list-style: none; margin: 0; padding: 0; }
+  .row { display: grid; grid-template-columns: 80px 1fr 200px; gap: 24px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--text); }
+  .row:hover h3 { color: var(--accent-ink); }
+  time { font-size: .8rem; color: var(--muted); text-transform: uppercase; }
+  .txt h3 { font-size: 1.15rem; margin: 0 0 .3em; transition: color .2s; }
+  .txt p { margin: 0 0 .4em; font-size: .93rem; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .th { aspect-ratio: 16 / 10; border-radius: var(--radius-sm); overflow: hidden; background: var(--surface-2); }
+  .th img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.85); transition: filter .3s; }
+  .row:hover .th img { filter: none; }
+  @media (max-width: 860px) {
+    .year { grid-template-columns: 1fr; gap: 0; }
+    .y { position: static; }
+    .row { grid-template-columns: 1fr 110px; gap: 14px; }
+    .row time { grid-column: 1 / -1; }
+  }
+</style>

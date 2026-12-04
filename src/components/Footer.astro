@@ -1,0 +1,63 @@
+---
+import { site } from '../data/site';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="top">
+      <div class="id">
+        <img src="/brand/logo.webp" alt="Brain Circuits and Behavior Lab logo" width="120" height="118" loading="lazy" />
+        <div>
+          <p class="title">Brain Circuits and Behavior Lab</p>
+          <p class="muted small">Clinical and Experimental Neuroscience area, <a href={site.links.idibaps}>IDIBAPS</a>, Barcelona. A node of the <a href={site.links.barccsyn}>BARCCSYN</a> community.</p>
+        </div>
+      </div>
+      <div class="cols">
+        <div>
+          <p class="label">Visit</p>
+          <p class="small">{site.address.main.map((l) => (<>{l}<br /></>))}</p>
+        </div>
+        <div>
+          <p class="label">Write</p>
+          <p class="small"><a href={`mailto:${site.email}`}>{site.email}</a></p>
+          <p class="label">Code</p>
+          <p class="small"><a href={site.links.github}>GitHub</a></p>
+        </div>
+        <div>
+          <p class="label">Explore</p>
+          <p class="small links">
+            <a href="/research/">Research</a><a href="/people/">People</a><a href="/publications/">Publications</a><a href="/resources/">Resources</a><a href="/news/">News</a><a href="/contact/">Contact</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="funders">
+      <p class="label">Our joint work is funded by</p>
+      <div class="strip"><img src="/media/drawing-004976.webp" alt="European Research Council, AGAUR, Obra Social la Caixa, Ministerio de Ciencia, and Fundació Privada Cellex" width="1400" height="131" loading="lazy" /></div>
+    </div>
+    <p class="legal mono">© {year} Brain Circuits and Behavior Lab · Built with <a href="https://astro.build">Astro</a>, hosted on GitHub Pages</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer { border-top: 1px solid var(--line); background: var(--bg-2); padding: 64px 0 32px; margin-top: 0; }
+  .top { display: grid; grid-template-columns: 1.1fr 1.6fr; gap: 48px; }
+  .id { display: flex; gap: 20px; align-items: flex-start; }
+  .id img { width: 96px; height: auto; border-radius: 16px; flex: none; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; margin: 0 0 .4em; }
+  .small { font-size: .92rem; line-height: 1.6; }
+  .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .label { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin: 0 0 .5em; }
+  .links { display: flex; flex-direction: column; }
+  .links a, .cols a { text-decoration: none; color: var(--text); }
+  .links a:hover, .cols a:hover { color: var(--accent-ink); }
+  .funders { margin-top: 48px; }
+  .strip { background: #fff; border-radius: 14px; padding: 14px 20px; }
+  .strip img { width: 100%; max-width: 1000px; margin: 0 auto; }
+  .legal { margin: 32px 0 0; font-size: .75rem; color: var(--faint); }
+  .legal a { color: inherit; }
+  @media (max-width: 860px) {
+    .top { grid-template-columns: 1fr; }
+    .cols { grid-template-columns: 1fr 1fr; }
+  }
+</style>

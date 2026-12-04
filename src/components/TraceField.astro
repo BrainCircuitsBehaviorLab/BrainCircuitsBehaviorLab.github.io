@@ -1,0 +1,113 @@
+---
+// Animated multichannel "recording": noisy traces with spikes scrolling by,
+// a nod to the raw striatal recordings that headed the old site.
+interface Props { channels?: number }
+const { channels = 16 } = Astro.props;
+---
+<canvas class="trace-field" data-channels={channels} aria-hidden="true"></canvas>
+
+<script>
+  function start(canvas: HTMLCanvasElement) {
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    const n = Number(canvas.dataset.channels) || 16;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let w = 0, h = 0, dpr = 1;
+    let colors = { a: '#ff7a45', b: '#7fe3c3', c: '#5a6375' };
+    const readColors = () => {
+      const cs = getComputedStyle(document.documentElement);
+      colors = { a: cs.getPropertyValue('--trace-a').trim(), b: cs.getPropertyValue('--trace-b').trim(), c: cs.getPropertyValue('--trace-c').trim() };
+    };
+    readColors();
+    window.addEventListener('themechange', readColors);
+
+    // each channel: ring buffer of samples
+    const step = 3; // px per sample
+    let len = 0;
+    let bufs: Float32Array[] = [];
+    const state = Array.from({ length: n }, (_, i) => ({
+      v: 0, rate: 0.004 + Math.random() * 0.02, refr: 0,
+      hot: i === 3 || i === 9 ? 'a' : i === 6 || i === 13 ? 'b' : 'c',
+      phase: Math.random() * 6.28,
+    }));
+    let t = 0;
+    // a slow population "UP state" that sweeps across channels
+    let up = 0;
+
+    function sample(i: number) {
+      const s = state[i];
+      const lfp = Math.sin(t * 0.035 + s.phase) * 0.18 + Math.sin(t * 0.011 + i * 0.4) * 0.12;
+      let x = lfp + (Math.random() - 0.5) * 0.28;
+      const boost = up > 0 ? 6 : 1;
+      if (s.refr > 0) { s.refr--; }
+      else if (Math.random() < s.rate * boost) { s.refr = 6; x -= 1.4 + Math.random() * 0.8; }
+      if (s.refr === 5) x += 0.9;
+      return x;
+    }
+
+    function resize() {
+      const r = canvas.getBoundingClientRect();
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = r.width; h = r.height;
+      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+      ctx!.setTransform(dpr, 0, 0, dpr, 0, 0);
+      len = Math.ceil(w / step) + 2;
+      bufs = Array.from({ length: n }, (_, i) => {
+        const b = new Float32Array(len);
+        for (let k = 0; k < len; k++) { t++; b[k] = sample(i); }
+        return b;
+      });
+    }
+
+    function draw() {
+      ctx!.clearRect(0, 0, w, h);
+      const gap = h / (n + 1);
+      const amp = gap * 0.42;
+      for (let i = 0; i < n; i++) {
+        const y0 = gap * (i + 1);
+        const s = state[i];
+        ctx!.beginPath();
+        const b = bufs[i];
+        for (let k = 0; k < len; k++) {
+          const x = k * step;
+          const y = y0 + b[k] * amp;
+          k === 0 ? ctx!.moveTo(x, y) : ctx!.lineTo(x, y);
+        }
+        ctx!.strokeStyle = s.hot === 'a' ? colors.a : s.hot === 'b' ? colors.b : colors.c;
+        ctx!.globalAlpha = s.hot === 'c' ? 0.55 : 0.9;
+        ctx!.lineWidth = s.hot === 'c' ? 1 : 1.4;
+        ctx!.stroke();
+      }
+      ctx!.globalAlpha = 1;
+    }
+
+    function tick() {
+      t++;
+      if (up > 0) up--; else if (Math.random() < 0.004) up = 60 + Math.random() * 80;
+      for (let i = 0; i < n; i++) {
+        const b = bufs[i];
+        b.copyWithin(0, 1);
+        b[len - 1] = sample(i);
+      }
+      draw();
+    }
+
+    resize();
+    draw();
+    let raf = 0, last = 0, visible = true;
+    const loop = (ts: number) => {
+      raf = requestAnimationFrame(loop);
+      if (!visible || ts - last < 33) return; // ~30 fps
+      last = ts;
+      tick();
+    };
+    if (!reduce) raf = requestAnimationFrame(loop);
+    new ResizeObserver(() => { resize(); draw(); }).observe(canvas);
+    new IntersectionObserver((e) => { visible = e[0].isIntersecting; }).observe(canvas);
+  }
+  document.querySelectorAll<HTMLCanvasElement>('canvas.trace-field').forEach(start);
+</script>
+
+<style>
+  .trace-field { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+</style>

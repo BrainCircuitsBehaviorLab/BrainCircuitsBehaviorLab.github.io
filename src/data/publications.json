@@ -1,0 +1,776 @@
+[
+ {
+  "title": "NMDA receptor hypofunction and working memory: effects beyond memory maintenance",
+  "authors": "Albert Compte, Tíffany Oña-Jodar, Balma Serrano-Porcar, Jaime de la Rocha",
+  "venue": "Biological Psychiatry 2026, ISSN 0006-3223",
+  "year": 2026,
+  "url": "https://doi.org/10.1016/j.biopsych.2026.09.002",
+  "doi": "10.1016/j.biopsych.2026.09.002",
+  "preprint": false
+ },
+ {
+  "title": "The Training Village: an open platform for continuous testing of rodents in cognitive tasks",
+  "authors": "Balma Serrano-Porcar, Rafael Marin, Javier Rodríguez, Caterina Barezzi, Harshkumar Vasoya, Donna Kean, Duncan Pottinger, Alex Taylor, Hernando Martínez Vergara, Jaime de la Rocha",
+  "venue": "eLife 5:RP111110 (2026)",
+  "year": 2026,
+  "url": "https://elifesciences.org/reviewed-preprints/111110",
+  "doi": "10.7554/eLife.111110.1",
+  "preprint": false
+ },
+ {
+  "title": "History-dependent Biases in Perceptual Decisions Depend on NMDA Receptors",
+  "authors": "Alessandro Toso, Ayelet Arazi, Anke Braun, Rafael Marin, Philipp Sterzer, Jaime de la Rocha, Tobias H. Donner",
+  "venue": "BioRxiv 2026.01.12.699039",
+  "year": 2026,
+  "url": "https://www.biorxiv.org/content/10.64898/2026.01.12.699039v1",
+  "doi": "10.64898/2026.01.12.699039",
+  "preprint": true
+ },
+ {
+  "title": "Competing Neural Decision Variables in Human Frontal Cortex Shape Decision Confidence",
+  "authors": "Alessandro Toso, Ayelet Arazi, Jaime de la Rocha, Konstantinos Tsetsos, Tobias H. Donner",
+  "venue": "BioRxiv 2025.10.28.684827",
+  "year": 2025,
+  "url": "https://www.biorxiv.org/content/10.1101/2025.10.28.684827v1",
+  "doi": "10.1101/2025.10.28.684827",
+  "preprint": true
+ },
+ {
+  "title": "Synaptic proteome diversity is shaped by the levels of glutamate receptors and their regulatory proteins",
+  "authors": "Reig-Viader, R., del Castillo-Berges, D., Burgas-Pau, A., … Sindreu C. & Bayés A.",
+  "venue": "Nat Commun 16, 10487 (2025)",
+  "year": 2025,
+  "url": "https://www.nature.com/articles/s41467-025-65490-9",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Neuro-immunobiology and treatment assessment in a mouse model of anti-NMDAR encephalitis",
+  "authors": "Maudes E, Planagumà J, Marmolejo L, Radosevic M, Serafim AB, Aguilar E, Sindreu C, Landa J, García-Serra A, Mannara F, Cunquero M, Smit A, Milano C, Peixoto-Moledo P, Guasp M, Ruiz-García R, Gray SM, Spatola M, Loza-Alvarez P, Sabater L, Matute C, Dalmau J.",
+  "venue": "Brain. 2025 Jun 3;148(6):2023-2037. PMID: 39719005",
+  "year": 2023,
+  "url": "https://academic.oup.com/brain/article-abstract/148/6/2023/7932191",
+  "doi": "10.1093/brain/awae410",
+  "preprint": false
+ },
+ {
+  "title": "Dopaminergic action prediction errors serve as a value-free teaching signal",
+  "authors": "Francesca Greenstreet+, Hernando Martinez-Vergara+, Yvonne Johansson+, Sthitapranjya Pati, Laura Schwarz, Stephen C. Lenzi, Jesse P. Geerts, Matthew Wisdom, Alina Gubanova, Lars B. Rollik, Jasvin Kaur, Theodore Moskovitz, Joseph Cohen, Emmett Thompson, Troy W. Margrie, Claudia Clopath & Marcus Stephenson-Jones.",
+  "venue": "Nature 643, 1333–1342 (2025). (+ Equal contribution)",
+  "year": 2025,
+  "url": "https://www.nature.com/articles/s41586-025-09008-9",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Redundant prefrontal hemispheres adapt storage strategy to working memory demands",
+  "authors": "Melanie Tschiersch, Akash Umakantha, Ryan C. Williamson, Matthew A. Smith, Joao Barbosa, Albert Compte",
+  "venue": "bioRxiv 2025.01.15.633176",
+  "year": 2025,
+  "url": "https://www.biorxiv.org/content/10.1101/2025.01.15.633176v2",
+  "doi": "10.1101/2025.01.15.633176",
+  "preprint": true
+ },
+ {
+  "title": "Fast and tight control of motor vigor by accumulated decision evidence",
+  "authors": "Manuel Molano-Mazón+, Alexandre Garcia-Duran+, Jordi Pastor-Ciurana+, Lluís Hernández-Navarro, Lejla Bektic, Debora Lombardo, Jaime de la Rocha*, Alexandre Hyafil*",
+  "venue": "Nature Communications 15, 10583 (2024)",
+  "year": 2024,
+  "url": "https://www.nature.com/articles/s41467-024-53586-7",
+  "doi": "10.1038/s41467-024-53586-7",
+  "preprint": false
+ },
+ {
+  "title": "Episodic recruitment of attractor dynamics in frontal cortex reveals distinct mechanisms for forgetting and lack of cognitive control in short-term memory",
+  "authors": "Tíffany Oña-Jodar, Genís Prat-Ortega, Chengyu Li, Josep Dalmau, Albert Compte +, Jaime de la Rocha +",
+  "venue": "bioRxiv 2024.02.18.579447; (+ Equal contribution)",
+  "year": 2024,
+  "url": "https://www.biorxiv.org/content/10.1101/2024.02.18.579447v1",
+  "doi": "10.1101/2024.02.18.579447",
+  "preprint": true
+ },
+ {
+  "title": "Neural signatures of reduced serial dependence in anti-NMDAR encephalitis and schizophrenia",
+  "authors": "Heike Stein, Joao Barbosa, Diego Lozano-Soldevilla, Mireia Rosa-Justicia, Alba Morató, Adrià Galan-Gadea, Laia Prades, Amaia Muñoz-Lopetegui, Helena Ariño, Eugenia Martinez-Hernandez, Mar Guasp, Josefina Castro-Fornieles, Josep Dalmau, Joan Santamaria, Albert Compte",
+  "venue": "PsyArXiv, 18 Jan 2024",
+  "year": 2024,
+  "url": "https://doi.org/10.31234/osf.io/kz73s",
+  "doi": null,
+  "preprint": true
+ },
+ {
+  "title": "Cholinergic neuromodulation of prefrontal attractor dynamics controls performance in spatial working memory",
+  "authors": "Alexandre Mahrach, David Bestue, Xue-Lian Qi, Christos Constantinidis, Albert Compte",
+  "venue": "Journal of Neuroscience 2024, 44 (23) e1225232024",
+  "year": 2024,
+  "url": "https://doi.org/10.1101/2024.01.17.576071",
+  "doi": "10.1523/JNEUROSCI.1225-23.2024",
+  "preprint": false
+ },
+ {
+  "title": "Country-level gender inequality is associated with structural differences in the brains of women and men",
+  "authors": "André Zugman et al.",
+  "venue": "Proc Natl Acad Sci U S A. 2023 May 16; 120(20): e2218782120",
+  "year": 2023,
+  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10193926/#",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Recurrent networks endowed with structural priors explain suboptimal animal behavior",
+  "authors": "Manuel Molano-Mazón, Yuxiu Shao, Daniel Duque, Guangyu Robert Yang, Srdjan Ostojic and Jaime de la Rocha",
+  "venue": "Current Biology 33(4), p622-638",
+  "year": 2023,
+  "url": "https://doi.org/10.1016/j.cub.2022.12.044",
+  "doi": "10.1016/j.cub.2022.12.044",
+  "preprint": false
+ },
+ {
+  "title": "Temporal integration is a robust feature of perceptual decisions",
+  "authors": "Alexandre Hyafil, Jaime de la Rocha, Cristina Pericás, Lleor N. Katz, Alexander C. Huk and Jonathan W. Pillow.",
+  "venue": "Elife 12 (2023): e84045",
+  "year": 2023,
+  "url": "https://elifesciences.org/articles/84045",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Clinical characterisation of patients in the post-acute stage of anti-NMDA receptor encephalitis: a prospective cohort study and comparison with patients with schizophrenia spectrum disorders",
+  "authors": "Mar Guasp, Mireia Rosa-Justicia, Amaia Muñoz-Lopetegi, Eugenia Martínez-Hernández, Thais Armangué, Gisela Sugranyes, Heike Stein, Roger Borràs, Laia Prades, Helena Ariño, Jesús Planagumà, Elena De-La-Serna, Domingo Escudero, Sara Llufriu, Raquel Sánchez-Valle, Joan Santamaria, Albert Compte, Josefina Castro-Fornieles, Josep Dalmau",
+  "venue": "The Lancet. Neurology, 01 Oct 2022, 21(10):899-910",
+  "year": 2022,
+  "url": "https://doi.org/10.1016/s1474-4422(22)00299-x",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "NeuroGym: An open resource for developing and sharing neuroscience tasks",
+  "authors": "Manuel Molano-Mazon, Joao Barbosa, Jordi Pastor-Ciurana, Marta Fradera, Ru-Yuan Zhang, Jeremy Forest, Jorge del Pozo Lerida, Li Ji-An, Christopher J Cueva, Jaime de la Rocha, Devika Narain, Guangyu Robert Yang. PsyArXiv. February 7, 2022. doi:10.31234/osf.io/aqc9n.",
+  "venue": "",
+  "year": 2022,
+  "url": "https://psyarxiv.com/aqc9n/",
+  "doi": "10.31234/osf.io/aqc9n",
+  "preprint": true
+ },
+ {
+  "title": "Isolating perceptual biases caused by trial history during auditory categorization",
+  "authors": "Daniel Duque and Jaime de la Rocha",
+  "venue": "BioRxiv 2022.01.17.476581",
+  "year": 2022,
+  "url": "https://www.biorxiv.org/content/10.1101/2022.01.17.476581v1",
+  "doi": "10.1101/2022.01.17.476581",
+  "preprint": true
+ },
+ {
+  "title": "Towards the next generation of recurrent network models for cognitive neuroscience",
+  "authors": "Guangyu Robert Yang and Manuel Molano-Mazón. Current Opinion in Neurobiology 70: 182-192. 2021",
+  "venue": "",
+  "year": 2021,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959438821001276",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Proactive and reactive accumulation-to-bound processes compete during perceptual decisions",
+  "authors": "Lluís Hernández-Navarro, Ainhoa Hermoso-Mendizabal, Daniel Duque, Jaime de la Rocha*, Alexandre Hyafil* (* equal contribution)",
+  "venue": "Nature Communictions, 12(1), 1-15. 2021",
+  "year": 2021,
+  "url": "https://www.nature.com/articles/s41467-021-27302-8",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Pinging the brain with visual impulses reveals electrically active, not activity-silent, working memories",
+  "authors": "Joao Barbosa,Diego Lozano-Soldevilla,Albert Compte",
+  "venue": "PLoS Biol 19(10): e3001436. A correction for this article has been published here",
+  "year": 2021,
+  "url": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3001436",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Across-area synchronization supports feature integration in a biophysical network model of working memory front",
+  "authors": "Joao Barbosa, Vahan Babushkin, Ainsley Temudo, Kartik K. Sreenivasan and Albert Compte",
+  "venue": "Frontiers in Neural Circuits, 15: 716965. 2021",
+  "year": 2021,
+  "url": "https://www.frontiersin.org/articles/10.3389/fncir.2021.716965/full",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Flexible categorization in perceptual decision making",
+  "authors": "Genís Prat-Ortega, Klaus Wimmer, Alex Roxin* and Jaime de la Rocha* (*equal contribution)",
+  "venue": "Nature Communications 12, 1283, 2021",
+  "year": 2021,
+  "url": "https://www.nature.com/articles/s41467-021-21501-z",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Towards biologically constrained attractor models of schizophrenia",
+  "authors": "Heike Stein, João Barbosa, and Albert Compte",
+  "venue": "Current Opinion in Neurobiology 70: 171-181. 2021",
+  "year": 2021,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0959438821001239",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "StimuliApp: psychophysical tests on mobile devices",
+  "authors": "Rafael Marin-Campos, Josep Dalmau, Albert Compte, Daniel Linares",
+  "venue": "Behavior Research Methods, 2020",
+  "year": 2020,
+  "url": "https://link.springer.com/article/10.3758/s13428-020-01491-4",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Reduced serial dependence suggests deficits in synaptic potentiation in anti-NMDAR encephalitis and schizophrenia",
+  "authors": "Heike Stein, João Barbosa, Mireia Rosa-Justicia, Laia Prades, Alba Morató, Adrià Galan, Helena Ariño, Elena Martinez-Hernandez, Josefina Castro-Fornieles, Josep Dalmau, Albert Compte",
+  "venue": "Nature Communications 11, 4250, 2020",
+  "year": 2020,
+  "url": "https://www.nature.com/articles/s41467-020-18033-3",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Interplay between persistent activity and activity-silent dynamics in prefrontal cortex underlies serial biases in working memory",
+  "authors": "João Barbosa*, Heike Stein*, Rebecca Martinez, Adrià Galan-Gadea, Sihai Li, Dr. Josep Dalmau, Kirsten Adam, Josep Valls-Solé, Christos Constantinidis, Albert Compte (*equal contribution)",
+  "venue": "Nature Neuroscience 23:1016–1024, 2020",
+  "year": 2020,
+  "url": "https://www.nature.com/articles/s41593-020-0644-4",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Response outcomes gate the impact of expectations on perceptual decisions",
+  "authors": "Ainhoa Hermoso-Mendizabal*, Alexandre Hyafil*, Pavel E. Rueda-Orozco, Santiago Jaramillo, David Robbe, Jaime de la Rocha (*equal contribution)",
+  "venue": "Nature Communications 11, 1057, 2020",
+  "year": 2020,
+  "url": "https://www.nature.com/articles/s41467-020-14824-w",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Cortical state transitions and stimulus response evolve along stiff and sloppy parameter dimensions, respectively",
+  "authors": "Adrián Ponce-Alvarez, Gabriela Mochol, Ainhoa Hermoso-Mendizabal, Jaime de la Rocha and Gustavo Deco",
+  "venue": "Elife 9: e53268. 2020",
+  "year": 2020,
+  "url": "https://www.biorxiv.org/content/10.1101/839365v1",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Septal GABAergic Inputs to CA1 Govern Contextual Memory Retrieval",
+  "authors": "Arnau Sans-Dublanc, Adrià Razzauti, Srinidhi Desikan, Marta Pascual, Hannah Monyer, Carlos Sindreu",
+  "venue": "Science advances 6.44: eaba5003. 2020",
+  "year": 2020,
+  "url": "https://advances.sciencemag.org/content/6/44/eaba5003?intcmp=trendmd-adv",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Spatial suppression and sensitivity for motion in schizophrenia",
+  "authors": "Daniel Linares, Silvia Amoretti, Rafael Marin-Campos, André Sousa, Laia Prades, Josep Dalmau, Miquel Bernardo, Albert Compte",
+  "venue": "Schizophrenia Bulletin Open, sgaa045. 2020",
+  "year": 2020,
+  "url": "https://academic.oup.com/schizbullopen/advance-article/doi/10.1093/schizbullopen/sgaa045/5901755",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Active information maintenance in working memory by a sensory cortex",
+  "authors": "Xiaoxing Zhang*, Wenjun Yan*, Wenliang Wang, Hongmei Fan, Ruiqing Hou, Yulei Chen, Zhaoqin Chen, Chaofan Ge, Shumin Duan, Albert Compte, Chengyu T Li (*equal contribution)",
+  "venue": "eLife 8:e43191. 2019",
+  "year": 2019,
+  "url": "https://elifesciences.org/articles/43191",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "﻿High-throughput task to study memory recall during spatial navigation in rodents",
+  "authors": "Lucia Morales*, David P. Tomás*, Josep Dalmau, Jaime de la Rocha and Pablo Jercog (*equal contribution)",
+  "venue": "Front. Behav. Neurosci., 2020",
+  "year": 2020,
+  "url": "https://www.frontiersin.org/articles/10.3389/fnbeh.2020.00064/full?report=reader",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Build-up of serial dependence in color working memory",
+  "authors": "João Barbosa, Albert Compte",
+  "venue": "Scientific reports, 10(1), 1-7. 2020",
+  "year": 2020,
+  "url": "https://www.nature.com/articles/s41598-020-67861-2",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Decoupling sensory from decisional choice biases in perceptual decision making",
+  "authors": "Daniel Linares, David Aguilar-Lleyda, Joan López-Moliner",
+  "venue": "eLife 2019;8:e43994. 2019",
+  "year": 2019,
+  "url": "https://elifesciences.org/articles/43994",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Validation of motion perception of briefly displayed images using a tablet",
+  "authors": "Daniel Linares, Rafael Marin-Campos, Josep Dalmau, Albert Compte",
+  "venue": "Scientific Reports 8:16056. 2018",
+  "year": 2018,
+  "url": "https://www.nature.com/articles/s41598-018-34466-9",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Selective attention: a plausible mechanism underlying confirmation bias",
+  "authors": "Genís Prat-Ortega, Jaime de la Rocha",
+  "venue": "Current Biology 28-19, R1151-R1154. 2018",
+  "year": 2018,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0960982218310698",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Subgenual anterior cingulate cortex controls sadness-induced modulations of cognitive and emotional network hubs",
+  "authors": "Juan P. Ramirez-Mahaluf, Joan Perramon, Begonya Otal, Pablo Villoslada, Albert Compte",
+  "venue": "Scientific Reports 8: 8566. 2018",
+  "year": 2018,
+  "url": "https://www.nature.com/articles/s41598-018-26317-4",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "The EASI model: A first integrative computational approximation to the natural history of COPD",
+  "authors": "Alvar Agustí*, Albert Compte*, Rosa Faner, Judith Garcia-Aymerich, Guillaume Noell, Borja G. Cosio, Robert Rodriguez-Roisin, Bartolomé Celli, Josep Maria Anto (*equal contribution)",
+  "venue": "PLOS ONE 12(10): e0185502. 2017",
+  "year": 2017,
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185502",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "UP-DOWN cortical dynamics reflect state transitions in a bistable network",
+  "authors": "Daniel Jercog, Alex Roxin, Peter Barthó, Artur Luczak, Albert Compte*, Jaime de la Rocha* (*equal contribution)",
+  "venue": "eLife 6:e22425. 2017",
+  "year": 2017,
+  "url": "https://elifesciences.org/articles/22425",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Mean-field equations for neuronal networks with arbitrary degree distributions",
+  "authors": "Duane Q. Nykamp, Daniel Friedman, Sammy Shaker, Maxwell Shinn, Michael Vella, Albert Compte, Alex Roxin",
+  "venue": "Physical Review E 95:042323. 2017",
+  "year": 2017,
+  "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.95.042323",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "A Computational Model of Major Depression: the Role of Glutamate Dysfunction on Cingulo-Frontal Network Dynamics",
+  "authors": "Juan P. Ramirez-Mahaluf, Alexander Roxin, Helen S. Mayberg, Albert Compte",
+  "venue": "Cerebral Cortex 27(1):660–679. 2017",
+  "year": 2017,
+  "url": "https://academic.oup.com/cercor/article/27/1/660/3056182",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Oscillations in the bistable regime of neuronal networks",
+  "authors": "Alex Roxin, Albert Compte",
+  "venue": "Physical Review E 94:012410. 2016",
+  "year": 2016,
+  "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.94.012410",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Transitions between Multiband Oscillatory Patterns Characterize Memory-Guided Perceptual Decisions in Prefrontal Circuits",
+  "authors": "Klaus Wimmer, Marc Ramon, Tatiana Pasternak, Albert Compte",
+  "venue": "Journal of Neuroscience 36(2):489-505. 2016",
+  "year": 2016,
+  "url": "https://www.jneurosci.org/content/36/2/489",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Neural circuit basis of visuo-spatial working memory precision: a computational and behavioral study",
+  "authors": "Rita Almeida, João Barbosa, Albert Compte",
+  "venue": "Journal of Neurophysiology 114(3):1806-1818. 2015",
+  "year": 2015,
+  "url": "https://www.physiology.org/doi/full/10.1152/jn.00362.2015",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Sensory integration dynamics in a hierarchical network explains choice probabilities in cortical area MT",
+  "authors": "Klaus Wimmer, Albert Compte, Alex Roxin, Diogo Peixoto, Alfonso Renart, Jaime de la Rocha",
+  "venue": "Nature Communications 6:6177. 2015",
+  "year": 2015,
+  "url": "http://www.nature.com/ncomms/2015/150204/ncomms7177/full/ncomms7177.html",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Stochastic transitions into silence cause noise correlations in cortical circuits",
+  "authors": "Gabriela Mochol, Ainhoa Hermoso-Mendizabal, Shuzo Sakata, Kenneth D. Harris, Jaime de la Rocha",
+  "venue": "PNAS 201410509. 2015",
+  "year": 2015,
+  "url": "http://www.pnas.org/content/early/2015/03/03/1410509112",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Bump attractor dynamics in prefrontal cortex explains behavioral precision in spatial working memory",
+  "authors": "Klaus Wimmer, Duane Q Nykamp, Christos Constantinidis, Albert Compte",
+  "venue": "Nature Neuroscience 17:431–439. 2014",
+  "year": 2014,
+  "url": "https://www.nature.com/articles/nn.3645",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Serotonin Regulates Performance Nonmonotonically in a Spatial Working Memory Network",
+  "authors": "Maria Cano-Colino, Rita Almeida, David Gomez-Cabrero, Francesc Artigas, Albert Compte",
+  "venue": "Cerebral Cortex 24(9):2449–2463. 2014",
+  "year": 2014,
+  "url": "https://academic.oup.com/cercor/article/24/9/2449/317803",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Trade-off between Capacity and Precision in Visuospatial Working Memory",
+  "authors": "Chantal Roggeman, Torkel Klingberg, Heleen E. M. Feenstra, Albert Compte, Rita Almeida",
+  "venue": "Journal of Cognitive Neuroscience 26(2):211-222. 2014",
+  "year": 2014,
+  "url": "https://www.mitpressjournals.org/doi/full/10.1162/jocn_a_00485",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Serotonergic modulation of spatial working memory: predictions from a computational network model",
+  "authors": "Maria Cano-Colino, Rita Almeida, Albert Compte",
+  "venue": "Frontiers in Integrative Neuroscience 7:71. 2013",
+  "year": 2013,
+  "url": "https://www.frontiersin.org/articles/10.3389/fnint.2013.00071/full",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "A Computational Model for Spatial Working Memory Deficits in Schizophrenia",
+  "authors": "Maria Cano-Colino, Albert Compte",
+  "venue": "Pharmacopsychiatry 45(S 01):S49-S56. 2012",
+  "year": 2012,
+  "url": "https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0032-1306314",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Scaling of temporal correlations in densely connected networks of LIF neurons",
+  "authors": "Jesús Manrique, Alfonso Renart, Jaime de la Rocha, Néstor Parga",
+  "venue": "BMC neuroscience 12(1), P249. 2011",
+  "year": 2011,
+  "url": "https://bmcneurosci.biomedcentral.com/articles/10.1186/1471-2202-12-S1-P249",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Workflow for generating competing hypothesis from models with parameter uncertainty",
+  "authors": "David Gomez-Cabrero, Albert Compte, Jesper Tegner",
+  "venue": "Interface Focus 1:438–449. 2011",
+  "year": 2011,
+  "url": "https://royalsocietypublishing.org/doi/full/10.1098/rsfs.2011.0015",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "How do neurons work together? Lessons from auditory cortex",
+  "authors": "Kenneth D. Harris, Peter Bartho, Paul Chadderton, Carina Curto, Jaime de la Rocha, Liad Hollender, Vladimir Itskov, Artur Luczak, Stephan L. Marguet, Alfonso Renart, Shuzo Sakata",
+  "venue": "Hearing research 271(1-2):37-53. 2011",
+  "year": 2011,
+  "url": "https://www.sciencedirect.com/science/article/pii/S0378595510003114",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Inhibitory Modulation of Cortical Up States",
+  "authors": "Maria V. Sanchez-Vives, Maurizio Mattia, Albert Compte, Maria Perez-Zabalza, Milena Winograd, Vanessa F. Descalzo, Ramon Reig",
+  "venue": "Journal of Neurophysiology 104(3):1314-1324. 2010",
+  "year": 2010,
+  "url": "https://www.physiology.org/doi/full/10.1152/jn.00178.2010",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Bistable, Irregular Firing and Population Oscillations in a Modular Attractor Memory Network",
+  "authors": "Mikael Lundqvist, Albert Compte, Anders Lansner",
+  "venue": "PLoS Comput Biol 6(6): e1000803. 2010",
+  "year": 2010,
+  "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000803",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Temperature Modulation of Slow and Fast Cortical Rhythms",
+  "authors": "Ramon Reig, Maurizio Mattia, Albert Compte, Carmen Belmonte, Maria V. Sanchez-Vives",
+  "venue": "Journal of Neurophysiology 103(3):1253-1261. 2010",
+  "year": 2010,
+  "url": "https://www.physiology.org/doi/full/10.1152/jn.00890.2009",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Reconciling Coherent Oscillation with Modulationof Irregular Spiking Activity in Selective Attention:Gamma-Range Synchronization between Sensoryand Executive Cortical Areas",
+  "authors": "Salva Ardid, Xiao-Jing Wang, David Gomez-Cabrero, Albert Compte",
+  "venue": "Journal of Neuroscience 30(8):2856-2870. 2010",
+  "year": 2010,
+  "url": "https://www.jneurosci.org/content/30/8/2856.long",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "The asynchronous state in cortical circuits",
+  "authors": "Alfonso Renart*, Jaime de la Rocha*, Peter Bartho, Liad Hollender, Néstor Parga, Alex Reyes, Kenneth D. Harris (*equal contribution)",
+  "venue": "Science 327:587- 590. 2010",
+  "year": 2010,
+  "url": "http://science.sciencemag.org/content/327/5965/587.long",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Stimulus-Dependent Correlations and Population Codes",
+  "authors": "Krešimir Josić, Eric Shea-Brown, Brent Doiron, Jaime de la Rocha",
+  "venue": "Neural computation 21(10), 2774-2804. 2009",
+  "year": 2009,
+  "url": "https://www.mitpressjournals.org/doi/abs/10.1162/neco.2009.10-08-879",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Computational disease modeling – fact or fiction?",
+  "authors": "Jesper N Tegnér, Albert Compte, Charles Auffray, Gary An, Gunnar Cedersund, Gilles Clermont, Boris Gutkin, Zoltán N Oltvai, Klaas Enno Stephan, Randy Thomas, Pablo Villoslada",
+  "venue": "BMC Systems Biology 3:56. 2009",
+  "year": 2009,
+  "url": "https://bmcsystbiol.biomedcentral.com/articles/10.1186/1752-0509-3-56",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Mechanism for top-down control of working memory capacity",
+  "authors": "Fredrik Edin, Torkel Klingberg, Pär Johansson, Fiona McNab, Jesper Tegnér, Albert Compte",
+  "venue": "PNAS 106(16):6802-6807. 2009",
+  "year": 2009,
+  "url": "https://www.pnas.org/content/106/16/6802",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Spontaneous High-Frequency (10–80 Hz) Oscillations during Up States in the Cerebral Cortex In Vitro",
+  "authors": "Albert Compte, Ramon Reig, Vanessa F. Descalzo, Michael A. Harvey, Gabriel D. Puccini, Maria V. Sanchez-Vives",
+  "venue": "Journal of Neuroscience 28 (51):13828-13844. 2008",
+  "year": 2008,
+  "url": "https://www.jneurosci.org/content/28/51/13828.long",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Linking the response properties of cells in auditory cortex with network architecture: co-tuning vs. lateral inhibition",
+  "authors": "Jaime de la Rocha, Cristina Marchetti, Max Schiff, Alex D. Reyes",
+  "venue": "Journal of Neuroscience 28(37):9151-9163. 2008",
+  "year": 2008,
+  "url": "http://www.jneurosci.org/content/28/37/9151",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Thalamocortical transformations of periodic stimuli: the effect of stimulus velocity and synaptic short-term depression in the vibrissa-barrel system",
+  "authors": "Jaime de la Rocha, Néstor Parga",
+  "venue": "Journal of Computational Neuroscience 25(1):122-40. 2008",
+  "year": 2008,
+  "url": "https://link.springer.com/article/10.1007%2Fs10827-007-0068-0",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Rhythmic Spontaneous Activity in the Piriform Cortex",
+  "authors": "Maria V. Sanchez-Vives, Vanessa F. Descalzo, Ramon Reig, N. A. Figueroa, Albert Compte, Roberto Gallego",
+  "venue": "Cerebral Cortex 18(5):1179–1192. 2008",
+  "year": 2008,
+  "url": "https://academic.oup.com/cercor/article/18/5/1179/348832",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Correlation and Synchrony Transfer in Integrate-and-Fire Neurons: Basic Properties and Consequences for Coding",
+  "authors": "Eric Shea-Brown, Krešimir Josić, Jaime de la Rocha, Brent Doiron",
+  "venue": "Physical review letters 100(10), 108102. 2008",
+  "year": 2008,
+  "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.100.108102",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Correlation between neural spike trains increases with firing rate",
+  "authors": "Jaime de la Rocha*, Brent Doiron*, Eric Shea-Brown, Krešimir Josić, Alex Reyes (*equal contribution)",
+  "venue": "Nature 448: 802-806. 2007",
+  "year": 2007,
+  "url": "https://www.nature.com/articles/nature06028",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "An Integrated Microcircuit Model of Attentional Processing in the Neocortex",
+  "authors": "Salva Ardid, Xiao-Jing Wang, Albert Compte",
+  "venue": "Journal of Neuroscience 27(32):8486-8495. 2007",
+  "year": 2007,
+  "url": "https://www.jneurosci.org/content/27/32/8486.long",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Integrated Mechanisms of Anticipation and Rate-of-Change Computations in Cortical Circuits",
+  "authors": "Gabriel D Puccini, Maria V Sanchez-Vives, Albert Compte",
+  "venue": "PLoS Computational Biology 3(5):e82. 2007",
+  "year": 2007,
+  "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030082",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Temporal Properties of Posterior Parietal Neuron Discharges During Working Memory and Passive Viewing",
+  "authors": "Frederik C. Joelving, Albert Compte, Christos Constantinidis",
+  "venue": "Journal of Neurophysiology 97(3): 2254-2266. 2007",
+  "year": 2007,
+  "url": "https://www.physiology.org/doi/full/10.1152/jn.00977.2006",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Stimulus Dependence of Barrel Cortex Directional Selectivity",
+  "authors": "Gabriel D. Puccini, Albert Compte, Miguel Maravall",
+  "venue": "PLoS ONE 1(1): e137. 2006",
+  "year": 2006,
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000137",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Selective detection of abrupt input changes by integration of spike-frequency adaptation and synaptic depression in a computational network model",
+  "authors": "Gabriel D. Puccini, Maria V. Sanchez-Vives, AlbertCompte",
+  "venue": "Journal of Physiology-Paris100(1–3): 1-15. 2006",
+  "year": 2006,
+  "url": "https://www.sciencedirect.com/science/article/pii/S092842570600057X?via%3Dihub",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Tuning Curve Shift by Attention Modulation in Cortical Neurons: a Computational Study of its Mechanisms",
+  "authors": "Albert Compte, Xiao-Jing Wang",
+  "venue": "Cerebral Cortex 16(6): 761–778. 2006",
+  "year": 2006,
+  "url": "https://academic.oup.com/cercor/article/16/6/761/312923",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Computational and in vitro studies of persistent activity: Edging towards cellular and synaptic mechanisms of working memory",
+  "authors": "Albert Compte",
+  "venue": "Neuroscience 139(1): 135-151. 2006",
+  "year": 2006,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0306452205006214?via%3Dihub",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Short-Term Synaptic Depression Causes a Non-Monotonic Response to Correlated Stimuli",
+  "authors": "Jaime de la Rocha, Néstor Parga",
+  "venue": "Journal of Neuroscience 25(37) 8416-8431. 2005",
+  "year": 2005,
+  "url": "https://www.jneurosci.org/content/25/37/8416.short",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Correlations modulate the non-monotonic response of a neuron with short-term plasticity",
+  "authors": "Jaime de la Rocha, Rubén Moreno, Néstor Parga",
+  "venue": "Neurocomputing 58, 313-319. 2004",
+  "year": 2004,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0925231204000578",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Temporally Irregular Mnemonic Persistent Activity in Prefrontal Neurons of Monkeys During a Delayed Response Task",
+  "authors": "Albert Compte, Christos Constantinidis, Jesper Tegnér, Sridhar Raghavachari, Matthew V. Chafee, Patricia S. Goldman-Rakic, Xiao-Jing Wang",
+  "venue": "Jorunal of Neurophysiology 90(5): 3441-3454. 2003",
+  "year": 2003,
+  "url": "https://www.physiology.org/doi/full/10.1152/jn.00949.2002",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Cellular and Network Mechanisms of Slow Oscillatory Activity (<1 Hz) and Wave Propagations in a Cortical Network Model",
+  "authors": "Albert Compte, Maria V. Sanchez-Vives, David A. McCormick, Xiao-Jing Wang",
+  "venue": "Journal of Neurophysiology 89(5): 2707-2725. 2003",
+  "year": 2003,
+  "url": "https://www.physiology.org/doi/full/10.1152/jn.00845.2002",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Response of Spiking Neurons to Correlated Inputs",
+  "authors": "Rubén Moreno, Jaime de la Rocha, Alfonso Renart, Néstor Parga",
+  "venue": "Physical Review Letters 89(28): 288101. 2002",
+  "year": 2002,
+  "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.89.288101",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "The dynamical stability of reverberatory neural circuits",
+  "authors": "Jesper Tegnér, Albert Compte, Xiao-Jing Wang",
+  "venue": "Biological Cybernetics 87(5–6): 471–481. 2002",
+  "year": 2002,
+  "url": "https://link.springer.com/article/10.1007%2Fs00422-002-0363-9",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Information transmission by stochastic synapses with short-term depression: neural coding and optimization",
+  "authors": "Jaime de la Rocha, Angel Nevado, Néstor Parga",
+  "venue": "Neurocomputing 44, 85-90. 2002",
+  "year": 2002,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0925231202003624",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "A model of the IT-PF network in object working memory which includes balanced persistent activity and tuned inhibition",
+  "authors": "Alfonso Renart, Ruben Moreno, Jaime de la Rocha, Nestor Parga, Edmund T Rolls",
+  "venue": "Neurocomputing 38, 1525-1531. 2001",
+  "year": 2001,
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0925231201005483",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Synaptic Mechanisms and Network Dynamics Underlying Spatial Working Memory in a Cortical Network Model",
+  "authors": "Albert Compte, Nicolas Brunel, Patricia S. Goldman-Rakic, Xiao-Jing Wang",
+  "venue": "Cerebral Cortex 10(9): 910–923. 2000",
+  "year": 2000,
+  "url": "https://academic.oup.com/cercor/article/10/9/910/289091",
+  "doi": null,
+  "preprint": false
+ },
+ {
+  "title": "Stochastic foundations of fractional dynamics",
+  "authors": "Albert Compte",
+  "venue": "Physical Review E 53: 4191. 1996",
+  "year": 1996,
+  "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.53.4191",
+  "doi": null,
+  "preprint": false
+ }
+]
