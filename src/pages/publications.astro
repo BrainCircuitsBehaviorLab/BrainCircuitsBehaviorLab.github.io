@@ -3,10 +3,6 @@ import Base from '../layouts/Base.astro';
 import pubs from '../data/publications.json';
 
 const years = [...new Set(pubs.map((p) => p.year))].sort((a, b) => b - a);
-// Highlight the group leaders' names in author lists
-const lead = /(Albert Compte|Compte A\.?|Jaime de la Rocha|de la Rocha J\.?|Carles Sindreu|Carlos Sindreu|Sindreu C\.?|Hernando Mart[ií]nez[- ]Vergara)/g;
-const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const hl = (s: string) => esc(s).replace(lead, '<b>$1</b>');
 const minY = Math.min(...years), maxY = Math.max(...years);
 ---
 <Base title="Publications" description="Publications of the Brain Circuits and Behavior Lab, IDIBAPS Barcelona, from 1996 to today.">
@@ -42,7 +38,7 @@ const minY = Math.min(...years), maxY = Math.max(...years);
             {pubs.filter((p) => p.year === y).map((p) => (
               <li class="pub" data-text={`${p.title} ${p.authors} ${p.venue}`.toLowerCase()}>
                 <h3>{p.url ? <a href={p.url}>{p.title}</a> : p.title}</h3>
-                <p class="authors" set:html={hl(p.authors)} />
+                <p class="authors">{p.authors}</p>
                 <p class="venue mono">
                   {p.preprint && <span class="chip accent">Preprint</span>}
                   <span>{p.venue}</span>
@@ -93,7 +89,6 @@ const minY = Math.min(...years), maxY = Math.max(...years);
   .pub h3 a { text-decoration: none; color: var(--text); }
   .pub h3 a:hover { color: var(--accent-ink); text-decoration: underline; }
   .authors { font-size: .92rem; color: var(--muted); margin: 0 0 .35em; }
-  .authors :global(b) { color: var(--text); font-weight: 600; }
   .venue { font-size: .78rem; color: var(--faint); margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
   .doi { color: var(--faint); text-decoration: none; }
   .doi:hover { color: var(--accent-ink); }
